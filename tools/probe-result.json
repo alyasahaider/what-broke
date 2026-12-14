@@ -1,0 +1,202 @@
+{
+ "netflix": {
+  "ok": false
+ },
+ "tiktok": {
+  "ok": false
+ },
+ "steam": {
+  "ok": false
+ },
+ "revolut": {
+  "ok": false
+ },
+ "grab": {
+  "ok": false
+ },
+ "uber": {
+  "ok": false
+ },
+ "yahoo": {
+  "ok": false
+ },
+ "gitlab": {
+  "ok": false
+ },
+ "signal": {
+  "ok": false
+ },
+ "npm": {
+  "ok": true,
+  "url": "https://status.npmjs.org/api/v2/summary.json",
+  "name": "npm"
+ },
+ "cloudflare": {
+  "ok": true,
+  "url": "https://www.cloudflarestatus.com/api/v2/summary.json",
+  "name": "Cloudflare Status"
+ },
+ "digitalocean": {
+  "ok": true,
+  "url": "https://status.digitalocean.com/api/v2/summary.json",
+  "name": "DigitalOcean"
+ },
+ "coinbase": {
+  "ok": true,
+  "url": "https://status.coinbase.com/api/v2/summary.json",
+  "name": "Coinbase"
+ },
+ "meta": {
+  "ok": false
+ },
+ "fastly": {
+  "ok": false
+ },
+ "mistral": {
+  "ok": true,
+  "url": "https://status.mistral.ai/api/v2/summary.json",
+  "name": "Mistral AI Status"
+ },
+ "telegram": {
+  "ok": false
+ },
+ "spotify": {
+  "ok": false
+ },
+ "openai": {
+  "ok": true,
+  "url": "https://status.openai.com/api/v2/summary.json",
+  "name": "OpenAI"
+ },
+ "perplexity": {
+  "ok": true,
+  "url": "https://status.perplexity.com/api/v2/summary.json",
+  "name": "Perplexity"
+ },
+ "vercel": {
+  "ok": true,
+  "url": "https://www.vercel-status.com/api/v2/summary.json",
+  "name": "Vercel"
+ },
+ "dropbox": {
+  "ok": true,
+  "url": "https://status.dropbox.com/api/v2/summary.json",
+  "name": "Dropbox"
+ },
+ "duolingo": {
+  "ok": true,
+  "url": "https://status.duolingo.com/api/v2/summary.json",
+  "name": "Duolingo"
+ },
+ "figma": {
+  "ok": true,
+  "url": "https://status.figma.com/api/v2/summary.json",
+  "name": "Figma"
+ },
+ "linkedin": {
+  "ok": true,
+  "url": "https://www.linkedin-status.com/api/v2/summary.json",
+  "name": "LinkedIn"
+ },
+ "kraken": {
+  "ok": true,
+  "url": "https://status.kraken.com/api/v2/summary.json",
+  "name": "Kraken"
+ },
+ "epic": {
+  "ok": true,
+  "url": "https://status.epicgames.com/api/v2/summary.json",
+  "name": "Epic Games Public"
+ },
+ "github": {
+  "ok": true,
+  "url": "https://www.githubstatus.com/api/v2/summary.json",
+  "name": "GitHub"
+ },
+ "anthropic": {
+  "ok": true,
+  "url": "https://status.anthropic.com/api/v2/summary.json",
+  "name": "Claude"
+ },
+ "canva": {
+  "ok": true,
+  "url": "https://www.canvastatus.com/api/v2/summary.json",
+  "name": "Canva"
+ },
+ "binance": {
+  "ok": false
+ },
+ "discord": {
+  "ok": true,
+  "url": "https://discordstatus.com/api/v2/summary.json",
+  "name": "Discord"
+ },
+ "claude": {
+  "ok": true,
+  "url": "https://status.claude.com/api/v2/summary.json",
+  "name": "Claude"
+ },
+ "atlassian": {
+  "ok": true,
+  "url": "https://status.atlassian.com/api/v2/summary.json",
+  "name": "Atlassian"
+ },
+ "roblox": {
+  "ok": false
+ },
+ "akamai": {
+  "ok": true,
+  "url": "https://www.akamaistatus.com/api/v2/summary.json",
+  "name": "Akamai"
+ },
+ "shopify": {
+  "ok": true,
+  "url": "https://www.shopifystatus.com/api/v2/summary.json",
+  "name": "Shopify"
+ },
+ "twilio": {
+  "ok": true,
+  "url": "https://status.twilio.com/api/v2/summary.json",
+  "name": "Twilio"
+ },
+ "stripe": {
+  "ok": false
+ },
+ "reddit": {
+  "ok": true,
+  "url": "https://www.redditstatus.com/api/v2/summary.json",
+  "name": "Reddit"
+ },
+ "wise": {
+  "ok": true,
+  "url": "https://status.wise.com/api/v2/summary.json",
+  "name": "Wise"
+ },
+ "zoom": {
+  "ok": true,
+  "url": "https://status.zoom.us/api/v2/summary.json",
+  "name": "Zoom"
+ },
+ "notion": {
+  "ok": false
+ },
+ "pinterest": {
+  "ok": true,
+  "url": "https://status.pinterest.com/api/v2/summary.json",
+  "name": "Pinterest"
+ },
+ "huggingface": {
+  "ok": false
+ },
+ "paypal": {
+  "ok": false
+ },
+ "x_api": {
+  "ok": false
+ },
+ "twitch": {
+  "ok": true,
+  "url": "https://status.twitch.tv/api/v2/summary.json",
+  "name": "Twitch"
+ }
+}

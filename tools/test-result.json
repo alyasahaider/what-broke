@@ -1,0 +1,92 @@
+{
+ "offline_file_desktop": {
+  "tiles": 40,
+  "regional": 15,
+  "events": 8,
+  "tlcnt": "37",
+  "mapRegs": 30,
+  "markers": 6,
+  "live": "Updated 1 min ago",
+  "snap": "Dec 14, 03:06 PM GMT+5:30",
+  "sum": "1 down · 0 disrupted",
+  "liveNotes": 25,
+  "overflowX": false,
+  "note": "Offline mode: you’re seeing the last saved data, not live st",
+  "filtered": {
+   "events": "20",
+   "regional": "7",
+   "regs": 9,
+   "fsum": "Showing events, regional services and map for Asia. Worldwide outages always show."
+  },
+  "tipOpen": true,
+  "externalBlocked": [],
+  "nonLocalRequests": [],
+  "consoleErrors": []
+ },
+ "offline_file_mobile": {
+  "tiles": 40,
+  "regional": 15,
+  "events": 8,
+  "tlcnt": "37",
+  "mapRegs": 30,
+  "markers": 6,
+  "live": "Updated 1 min ago",
+  "snap": "Dec 14, 03:06 PM GMT+5:30",
+  "sum": "1 down · 0 disrupted",
+  "liveNotes": 25,
+  "overflowX": false,
+  "note": "Offline mode: you’re seeing the last saved data, not live st",
+  "filtered": {
+   "events": "15",
+   "regional": "6",
+   "regs": 1,
+   "fsum": "Showing events, regional services and map for India. Worldwide outages always show."
+  },
+  "externalBlocked": [],
+  "nonLocalRequests": [],
+  "consoleErrors": []
+ },
+ "hosted_local": {
+  "tiles": 40,
+  "regional": 15,
+  "events": 8,
+  "tlcnt": "37",
+  "mapRegs": 30,
+  "markers": 6,
+  "live": "Updated 1 min ago",
+  "snap": "Dec 14, 03:06 PM GMT+5:30",
+  "sum": "1 down · 0 disrupted",
+  "liveNotes": 25,
+  "overflowX": false,
+  "note": "Online: tiles marked Official status page refresh by themsel",
+  "filtered": {
+   "events": "22",
+   "regional": "7",
+   "regs": 12,
+   "fsum": "Showing events, regional services and map for Americas. Worldwide outages always show."
+  },
+  "sw": "controlling",
+  "swReg": true,
+  "offlineReloadTiles": 40,
+  "externalBlocked": [],
+  "nonLocalRequests": [],
+  "consoleErrors": []
+ },
+ "hosted_mobile": {
+  "tiles": 40,
+  "regional": 15,
+  "events": 8,
+  "tlcnt": "37",
+  "mapRegs": 30,
+  "markers": 6,
+  "live": "Updated 1 min ago",
+  "snap": "Dec 14, 03:06 PM GMT+5:30",
+  "sum": "1 down · 0 disrupted",
+  "liveNotes": 25,
+  "overflowX": false,
+  "note": "Online: tiles marked Official status page refresh by themsel",
+  "externalBlocked": [],
+  "nonLocalRequests": [],
+  "consoleErrors": []
+ }
+}

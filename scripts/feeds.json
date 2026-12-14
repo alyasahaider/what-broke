@@ -1,0 +1,127 @@
+{
+  "_about": "Which live feed each service tile reads. Keys are service ids from src/content.json. type: statuspage | slack | aws_rss | azure_rss | apple | m365 | psn | xbox | meta_orgs | google_ws | google_cloud",
+  "whatsapp": {
+    "type": "meta_orgs",
+    "url": "https://metastatus.com/data/orgs.json",
+    "match": [
+      "whatsapp"
+    ],
+    "page": "https://metastatus.com/",
+    "note": "Meta's business-tools status (WhatsApp Business API). Meta has no public status page for the consumer apps."
+  },
+  "facebook": {
+    "type": "meta_orgs",
+    "url": "https://metastatus.com/data/orgs.json",
+    "match": [
+      "messenger",
+      "facebook-login"
+    ],
+    "page": "https://metastatus.com/",
+    "note": "Meta business tools status"
+  },
+  "gmail": {
+    "type": "google_ws",
+    "url": "https://www.google.com/appsstatus/dashboard/incidents.json",
+    "match": [
+      "Gmail"
+    ],
+    "page": "https://www.google.com/appsstatus/dashboard/"
+  },
+  "gcloud": {
+    "type": "google_cloud",
+    "url": "https://status.cloud.google.com/incidents.json",
+    "page": "https://status.cloud.google.com/"
+  },
+  "m365": {
+    "type": "m365",
+    "url": "https://status.cloud.microsoft/api/posts/m365Consumer",
+    "page": "https://status.cloud.microsoft/"
+  },
+  "outlook": {
+    "type": "m365",
+    "url": "https://status.cloud.microsoft/api/posts/m365Consumer",
+    "page": "https://status.cloud.microsoft/"
+  },
+  "azure": {
+    "type": "azure_rss",
+    "url": "https://azure.status.microsoft/en-us/status/feed/",
+    "page": "https://azure.status.microsoft/en-us/status"
+  },
+  "aws": {
+    "type": "aws_rss",
+    "url": "https://status.aws.amazon.com/rss/all.rss",
+    "page": "https://health.aws.amazon.com/health/status"
+  },
+  "apple": {
+    "type": "apple",
+    "url": "https://www.apple.com/support/systemstatus/data/system_status_en_US.js",
+    "page": "https://www.apple.com/support/systemstatus/"
+  },
+  "slack": {
+    "type": "slack",
+    "url": "https://slack-status.com/api/v2.0.0/current",
+    "page": "https://slack-status.com/"
+  },
+  "psn": {
+    "type": "psn",
+    "url": "https://status.playstation.com/data/statuses/region/SCEA.json",
+    "page": "https://status.playstation.com/"
+  },
+  "xbox": {
+    "type": "xbox",
+    "url": "https://xnotify.xboxlive.com/servicestatusv6/US/en-US",
+    "page": "https://support.xbox.com/xbox-live-status"
+  },
+  "cloudflare": {
+    "type": "statuspage",
+    "base": "https://www.cloudflarestatus.com"
+  },
+  "chatgpt": {
+    "type": "statuspage",
+    "base": "https://status.openai.com"
+  },
+  "claude": {
+    "type": "statuspage",
+    "base": "https://status.claude.com"
+  },
+  "discord": {
+    "type": "statuspage",
+    "base": "https://discordstatus.com"
+  },
+  "zoom": {
+    "type": "statuspage",
+    "base": "https://status.zoom.us"
+  },
+  "github": {
+    "type": "statuspage",
+    "base": "https://www.githubstatus.com"
+  },
+  "fortnite": {
+    "type": "statuspage",
+    "base": "https://status.epicgames.com"
+  },
+  "reddit": {
+    "type": "statuspage",
+    "base": "https://www.redditstatus.com"
+  },
+  "shopify": {
+    "type": "statuspage",
+    "base": "https://www.shopifystatus.com"
+  },
+  "dropbox": {
+    "type": "statuspage",
+    "base": "https://status.dropbox.com"
+  },
+  "coinbase": {
+    "type": "statuspage",
+    "base": "https://status.coinbase.com"
+  },
+  "canva": {
+    "type": "statuspage",
+    "base": "https://www.canvastatus.com"
+  },
+  "linkedin": {
+    "type": "statuspage",
+    "base": "https://www.linkedin-status.com"
+  }
+}

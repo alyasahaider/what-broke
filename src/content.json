@@ -1,0 +1,1963 @@
+{
+ "version": 2,
+ "snapshot_utc": "2026-12-14T09:36:00Z",
+ "site_url": "https://alyasahaider.github.io/what-broke/",
+ "skynet_deadline_utc": "2026-12-15T14:25:00Z",
+ "sources": {
+  "mashable": [
+   "Mashable ME: Meta outage and recovery",
+   "https://me.mashable.com/tech/79169/instagram-whatsapp-and-facebook-down-today-what-broke-across-metas-platforms-and-latest-recovery-sta"
+  ],
+  "reuters_meta": [
+   "Reuters: Meta apps recover after outage (headline)",
+   "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+  ],
+  "cnn": [
+   "CNN: Meta outages",
+   "https://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk"
+  ],
+  "aa": [
+   "Android Authority: Meta apps down",
+   "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/"
+  ],
+  "theweek": [
+   "The Week: Kotak outage crosses 16 hours",
+   "https://www.theweek.in/news/biz-tech/2026/12/14/kotak-bank-outage-crosses-16-hours-when-will-upi-and-mobile-banking-be-back.html"
+  ],
+  "hbl": [
+   "BusinessLine: Kotak outage hits UPI, apps, ATMs",
+   "https://www.thehindubusinessline.com/markets/stock-markets/kotak-mahindra-bank-outage-disrupts-upi-mobile-banking-atms-across-india/article71813123.ece"
+  ],
+  "kotak_it": [
+   "India Today: Kotak Bank outage",
+   "https://www.indiatoday.in/technology/news/story/kotak-bank-hit-by-major-outage-upi-atms-and-all-banking-services-down-3060631-2026-12-14"
+  ],
+  "geob_jio": [
+   "GeoBlackout: Jio outage, 14 Dec",
+   "https://geoblackout.com/en-in/live/outage-jio-2026-12-14"
+  ],
+  "geob_air": [
+   "GeoBlackout: Airtel outage, 14 Dec",
+   "https://geoblackout.com/en-in/live/outage-airtel-2026-12-14"
+  ],
+  "gw": [
+   "GeekWire: Azure storage outage",
+   "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/"
+  ],
+  "toi": [
+   "Times of India: IndiGo and Azure (headline)",
+   "https://timesofindia.indiatimes.com/city/mumbai/over-51000-indigo-passengers-affected-after-microsoft-azure-outage-airline-cancels-287-flights-31134-rebooked-and-3497-seek-refunds-mumbai-accounts-for-52-cancellations/articleshow/136719614.cms"
+  ],
+  "it42": [
+   "India Today: the '42 hours' post and the outages",
+   "https://www.indiatoday.in/technology/news/story/in-42-hours-internet-will-shut-down-after-microsoft-whatsapp-outage-a-chilling-warning-is-viral-3060779-2026-12-14"
+  ],
+  "ndtv": [
+   "NDTV Profit on X: Outlook sign-in spike, 12 Dec",
+   "https://x.com/NDTVProfit/status/2131798823576240177"
+  ],
+  "apple_dec": [
+   "9to5Mac: Apple services outage, 8 Dec",
+   "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/"
+  ],
+  "macrumors": [
+   "MacRumors: Apple blames internal update, 17 Nov",
+   "https://www.macrumors.com/2026/11/17/apple-outage-internal-update/"
+  ],
+  "pagerly": [
+   "Pagerly: November 2026 outages compared",
+   "https://www.pagerly.io/blog/november-2026-outages-microsoft-faa-chase-united-apple"
+  ],
+  "stan": [
+   "Bloomberg via FMT: StanChart outage",
+   "https://www.freemalaysiatoday.com/category/business/2026/12/08/stanchart-works-to-restore-online-banking-after-cyberattack"
+  ],
+  "radar_haiti1": [
+   "Cloudflare Radar on X: Haiti, 24 Nov",
+   "https://x.com/CloudflareRadar/status/2125371049294659805"
+  ],
+  "radar_haiti2": [
+   "Cloudflare Radar on X: Haiti, 26 Nov",
+   "https://x.com/CloudflareRadar/status/2126328871523942485"
+  ],
+  "dawn": [
+   "Dawn: Pakistan cable fixed",
+   "https://www.dawn.com/news/2047668"
+  ],
+  "radar_pk": [
+   "Cloudflare Radar on X: Pakistan, 19 Nov",
+   "https://x.com/CloudflareRadar/status/2123214677220217086"
+  ],
+  "nau": [
+   "Nau.ch: Salt outage",
+   "https://www.nau.ch/news/schweiz/internet-storungen-bei-salt-swisscom-sunrise-67203706"
+  ],
+  "radar_ch": [
+   "Cloudflare Radar on X: Salt traffic",
+   "https://x.com/CloudflareRadar/status/2123352509846818853"
+  ],
+  "bbc_banks": [
+   "BBC: US bank outages",
+   "https://www.bbc.co.uk/news/articles/cj752wvqneq6o"
+  ],
+  "faa": [
+   "FAA: Nationwide ground stop Q&A",
+   "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers"
+  ],
+  "wiki_ms": [
+   "Wikipedia: 2026 Microsoft outage",
+   "https://en.wikipedia.org/wiki/2026_Microsoft_outage"
+  ],
+  "ookla": [
+   "Ookla: Biggest outages of 2026",
+   "https://www.ookla.com/articles/largest-outages-of-2026"
+  ],
+  "radar_ms": [
+   "Cloudflare Radar on X: Microsoft 365, 12 Nov",
+   "https://x.com/CloudflareRadar/status/2121241680007377398"
+  ],
+  "warn": [
+   "WARNPOINT: country outages from IODA data",
+   "https://warnpoint.com/internet-outages"
+  ],
+  "privacy": [
+   "PrivacyAffairs: 2026 internet shutdown tracker (to 20 Nov)",
+   "https://www.privacyaffairs.com/internet-shutdowns/"
+  ],
+  "medianama": [
+   "MediaNama: India's November shutdown (SFLC.in data)",
+   "https://www.medianama.com/2026/12/223-india-internet-shutdown-november/"
+  ],
+  "accessnow": [
+   "Access Now: #KeepItOn internet shutdowns",
+   "https://www.accessnow.org/internet-shutdowns/"
+  ],
+  "radar_py": [
+   "Cloudflare Radar on X: Paraguay storm, 9 Dec",
+   "https://x.com/CloudflareRadar/status/2130610476849549684"
+  ],
+  "radar_pf": [
+   "Cloudflare Radar on X: Tahiti power cut",
+   "https://x.com/CloudflareRadar/status/2128812416595362056"
+  ],
+  "radar_co": [
+   "Cloudflare Radar on X: Colombia, 3 Dec",
+   "https://x.com/CloudflareRadar/status/2128567320217841921"
+  ],
+  "radar_ci": [
+   "Cloudflare Radar on X: Côte d'Ivoire, 23 Nov",
+   "https://x.com/CloudflareRadar/status/2124925847068917811"
+  ],
+  "radar_gf": [
+   "Cloudflare Radar on X: French Guiana",
+   "https://x.com/CloudflareRadar/status/2124838923268763794"
+  ],
+  "radar_do": [
+   "Cloudflare Radar on X: Dominican Republic, 7 Nov",
+   "https://x.com/CloudflareRadar/status/2119021204161826981"
+  ],
+  "radar_aw": [
+   "Cloudflare Radar on X: Aruba, 5 Nov",
+   "https://x.com/CloudflareRadar/status/2118716667429597628"
+  ],
+  "radar_ua1": [
+   "Cloudflare Radar on X: Zhytomyr, 3 Nov",
+   "https://x.com/CloudflareRadar/status/2117729988929573291"
+  ],
+  "radar_ua2": [
+   "Cloudflare Radar on X: Dnipropetrovsk, 9 Nov",
+   "https://x.com/CloudflareRadar/status/2119759535682535615"
+  ],
+  "radar_pe": [
+   "Cloudflare Radar on X: northern Peru, 1 Nov",
+   "https://x.com/CloudflareRadar/status/2117190286656917566"
+  ],
+  "gh_status": [
+   "GitHub status: incident history",
+   "https://www.githubstatus.com/history"
+  ],
+  "gh_dec2": [
+   "GitHub status: Webhooks and Actions, 2 Dec",
+   "https://stspg.io/1vhl5mtky7g3"
+  ],
+  "claude_dec7": [
+   "Claude status: errors for multiple models, 7 Dec",
+   "https://stspg.io/cqvbn61lxbwh"
+  ],
+  "openai_status": [
+   "OpenAI status: incident history",
+   "https://status.openai.com/history"
+  ],
+  "epic1": [
+   "Epic Games status: Fortnite login, 5 Dec",
+   "https://stspg.io/tncskr23h4jb"
+  ],
+  "epic2": [
+   "Epic Games status: Fortnite login, 18 Nov",
+   "https://stspg.io/sj043808mycb"
+  ],
+  "cf_r2": [
+   "Cloudflare status: R2 upload errors, 1 Dec",
+   "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8"
+  ],
+  "dropbox_nov20": [
+   "Dropbox status: incident, 20 Nov",
+   "https://stspg.io/njzlzrzr1yyh"
+  ],
+  "gcp": [
+   "Google Cloud status: incidents",
+   "https://status.cloud.google.com/"
+  ],
+  "aws": [
+   "AWS Health Dashboard",
+   "https://health.aws.amazon.com/health/status"
+  ]
+ },
+ "countries": {
+  "US": [
+   "United States",
+   [
+    "Americas"
+   ]
+  ],
+  "CA": [
+   "Canada",
+   [
+    "Americas"
+   ]
+  ],
+  "BR": [
+   "Brazil",
+   [
+    "Americas"
+   ]
+  ],
+  "PY": [
+   "Paraguay",
+   [
+    "Americas"
+   ]
+  ],
+  "CO": [
+   "Colombia",
+   [
+    "Americas"
+   ]
+  ],
+  "PE": [
+   "Peru",
+   [
+    "Americas"
+   ]
+  ],
+  "VE": [
+   "Venezuela",
+   [
+    "Americas"
+   ]
+  ],
+  "HT": [
+   "Haiti",
+   [
+    "Americas"
+   ],
+   [
+    -72.3,
+    18.9
+   ]
+  ],
+  "DO": [
+   "Dominican Republic",
+   [
+    "Americas"
+   ],
+   [
+    -70.2,
+    18.8
+   ]
+  ],
+  "AW": [
+   "Aruba",
+   [
+    "Americas"
+   ],
+   [
+    -69.97,
+    12.52
+   ]
+  ],
+  "GF": [
+   "French Guiana",
+   [
+    "Americas"
+   ],
+   [
+    -53.1,
+    3.9
+   ]
+  ],
+  "VI": [
+   "US Virgin Islands",
+   [
+    "Americas"
+   ],
+   [
+    -64.9,
+    18.34
+   ]
+  ],
+  "CH": [
+   "Switzerland",
+   [
+    "Europe"
+   ],
+   [
+    8.2,
+    46.8
+   ]
+  ],
+  "GB": [
+   "United Kingdom",
+   [
+    "Europe"
+   ]
+  ],
+  "UA": [
+   "Ukraine",
+   [
+    "Europe"
+   ]
+  ],
+  "RU": [
+   "Russia",
+   [
+    "Europe",
+    "Asia"
+   ]
+  ],
+  "KE": [
+   "Kenya",
+   [
+    "Africa"
+   ]
+  ],
+  "ZA": [
+   "South Africa",
+   [
+    "Africa"
+   ]
+  ],
+  "CI": [
+   "Côte d'Ivoire",
+   [
+    "Africa"
+   ]
+  ],
+  "EG": [
+   "Egypt",
+   [
+    "Africa",
+    "Middle East"
+   ]
+  ],
+  "TN": [
+   "Tunisia",
+   [
+    "Africa"
+   ]
+  ],
+  "IQ": [
+   "Iraq",
+   [
+    "Middle East"
+   ]
+  ],
+  "JO": [
+   "Jordan",
+   [
+    "Middle East"
+   ]
+  ],
+  "IR": [
+   "Iran",
+   [
+    "Middle East"
+   ]
+  ],
+  "AE": [
+   "United Arab Emirates",
+   [
+    "Middle East"
+   ]
+  ],
+  "AZ": [
+   "Azerbaijan",
+   [
+    "Asia",
+    "Europe"
+   ]
+  ],
+  "IN": [
+   "India",
+   [
+    "Asia"
+   ]
+  ],
+  "PK": [
+   "Pakistan",
+   [
+    "Asia"
+   ]
+  ],
+  "SG": [
+   "Singapore",
+   [
+    "Asia"
+   ],
+   [
+    103.8,
+    1.35
+   ]
+  ],
+  "HK": [
+   "Hong Kong",
+   [
+    "Asia"
+   ],
+   [
+    114.2,
+    22.3
+   ]
+  ],
+  "JP": [
+   "Japan",
+   [
+    "Asia"
+   ]
+  ],
+  "PH": [
+   "Philippines",
+   [
+    "Asia"
+   ]
+  ],
+  "MM": [
+   "Myanmar",
+   [
+    "Asia"
+   ]
+  ],
+  "AU": [
+   "Australia",
+   [
+    "Oceania"
+   ]
+  ],
+  "NZ": [
+   "New Zealand",
+   [
+    "Oceania"
+   ]
+  ],
+  "PF": [
+   "French Polynesia",
+   [
+    "Oceania"
+   ],
+   [
+    -149.4,
+    -17.6
+   ]
+  ]
+ },
+ "events": [
+  {
+   "id": "meta",
+   "start": "2026-12-14",
+   "date": "14 Dec",
+   "kind": "service",
+   "stype": "news",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD",
+    "US",
+    "IN",
+    "AE",
+    "AU"
+   ],
+   "title": "WhatsApp, Instagram and Facebook fail worldwide for about 3 hours",
+   "what": "Messages got stuck, feeds would not refresh and posts would not upload. Reports started climbing around 09:45 IST (04:15 UTC) and eased roughly three hours later. Meta did not give a cause.",
+   "impact": "Instagram alone drew more than 32,900 Downdetector reports at the peak. Reports came from the US, India, the UAE, Australia, Europe and Asia. Meta's business status page later marked its business tools resolved.",
+   "src": [
+    "mashable",
+    "reuters_meta",
+    "cnn"
+   ]
+  },
+  {
+   "id": "jioairtel",
+   "start": "2026-12-14",
+   "date": "14 Dec",
+   "kind": "network",
+   "stype": "users",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "IN"
+   ],
+   "title": "Jio and Airtel mobile internet complaints in India",
+   "what": "A crowd-reporting site logged mobile internet problems on both networks across many states. No cause was given.",
+   "impact": "Jio about 09:55–13:32 IST, Airtel about 10:17–11:56 IST. Report counts were small (around 100 and 66) and may partly be people blaming their network for the Meta outage.",
+   "src": [
+    "geob_jio",
+    "geob_air"
+   ]
+  },
+  {
+   "id": "kotak",
+   "start": "2026-12-13",
+   "date": "13–14 Dec",
+   "kind": "service",
+   "stype": "news",
+   "st": "down",
+   "tag": "No fix confirmed yet",
+   "countries": [
+    "IN"
+   ],
+   "title": "Kotak Mahindra Bank: app, net banking, UPI and ATMs stop working",
+   "what": "First complaints came around 21:50 IST on Sunday 13 Dec, after a planned maintenance window. The bank said engineers were working on it, and that ATMs and all channels were affected.",
+   "impact": "More than 16 hours later it was still broken: 909 reports on Downdetector by 13:23 IST on 14 Dec. People couldn't pay restaurant bills, auto fares, hospital or travel payments. Other big Indian banks had no wide outage.",
+   "src": [
+    "theweek",
+    "hbl",
+    "kotak_it"
+   ]
+  },
+  {
+   "id": "azure",
+   "start": "2026-12-13",
+   "date": "13 Dec",
+   "kind": "service",
+   "stype": "news",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD",
+    "IN"
+   ],
+   "title": "Microsoft Azure cloud storage fails in dozens of regions",
+   "what": "Software that runs Azure's storage servers kept crashing from about 09:30 Pacific (23:00 IST). Microsoft found signs of memory corruption, saw no evidence of a cyberattack and said service was restored that evening.",
+   "impact": "IndiGo cancelled 260+ flights (GeekWire); a Times of India headline says 287 flights and 51,000+ passengers. Snowflake, MongoDB and Elastic warned of problems.",
+   "src": [
+    "gw",
+    "toi",
+    "it42"
+   ]
+  },
+  {
+   "id": "m365b",
+   "start": "2026-12-12",
+   "date": "12 Dec",
+   "kind": "service",
+   "stype": "users",
+   "st": "rec",
+   "tag": "Minor",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "Outlook sign-in problems again",
+   "what": "Downdetector showed a new spike of people unable to sign in to Outlook, a month after the big November outage.",
+   "impact": "Much smaller than November. We found no size figure.",
+   "src": [
+    "ndtv"
+   ]
+  },
+  {
+   "id": "claude",
+   "start": "2026-12-07",
+   "date": "7 Dec",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "Claude AI: errors across several models for about 50 minutes",
+   "what": "Anthropic's status page marked a critical incident: elevated errors for multiple Claude models, 07:30–08:21 UTC.",
+   "impact": "Requests failed or errored for some users during that window.",
+   "src": [
+    "claude_dec7"
+   ]
+  },
+  {
+   "id": "apple2",
+   "start": "2026-12-08",
+   "date": "8–9 Dec",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "Apple App Store, Music, TV and Podcasts go down",
+   "what": "Apple's status page confirmed problems from 7:37 pm New York time on 8 Dec (00:37 UTC 9 Dec). Apple said all was resolved by the morning of 9 Dec.",
+   "impact": "Apple said \"some users\" were affected. Reports suggested Apple Pay had problems too, which Apple did not confirm.",
+   "src": [
+    "apple_dec"
+   ]
+  },
+  {
+   "id": "stanchart",
+   "start": "2026-12-05",
+   "date": "5–7 Dec",
+   "kind": "service",
+   "stype": "news",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "SG",
+    "HK",
+    "IN",
+    "PK",
+    "KE"
+   ],
+   "title": "Standard Chartered switches off mobile and online banking for ~45 hours",
+   "what": "The bank shut services over the weekend after spotting \"unusual\" activity, to contain any damage. It later said services were back in nearly all major markets.",
+   "impact": "Customers reported problems in Pakistan, Singapore, India, Hong Kong and Kenya.",
+   "src": [
+    "stan"
+   ]
+  },
+  {
+   "id": "fortnite",
+   "start": "2026-12-05",
+   "date": "5 Dec · 18 Nov",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "Fortnite login and matchmaking fail (twice)",
+   "what": "Epic Games' status page logged short major incidents with logins and matchmaking on 18 Nov (GTA VI launch day) and 5 Dec.",
+   "impact": "Players couldn't log in or find matches for about 10–40 minutes each time.",
+   "src": [
+    "epic1",
+    "epic2"
+   ]
+  },
+  {
+   "id": "py",
+   "start": "2026-12-09",
+   "date": "9 Dec",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Power cut",
+   "countries": [
+    "PY"
+   ],
+   "title": "Paraguay: storm knocks out power and internet",
+   "what": "Storm-related power outages cut internet traffic from about 00:15 UTC (21:15 local, 8 Dec).",
+   "impact": "Traffic fell by as much as 68% at 04:00 UTC, as seen from Cloudflare's network.",
+   "src": [
+    "radar_py"
+   ]
+  },
+  {
+   "id": "pf",
+   "start": "2026-12-03",
+   "date": "3 Dec",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Power cut",
+   "countries": [
+    "PF"
+   ],
+   "title": "French Polynesia: Tahiti blackout cuts internet",
+   "what": "A general power outage in Tahiti disrupted all major internet providers from about 20:15 UTC.",
+   "impact": "Web requests dropped by as much as 68%, recovering as power returned after about three hours.",
+   "src": [
+    "radar_pf"
+   ]
+  },
+  {
+   "id": "co",
+   "start": "2026-12-03",
+   "date": "3 Dec",
+   "kind": "network",
+   "stype": "network",
+   "st": "unc",
+   "tag": "Recovery not confirmed",
+   "countries": [
+    "CO"
+   ],
+   "title": "Colombia: Movistar (now Tigo) network disruption",
+   "what": "A disruption at Movistar Colombia, now operating as Tigo, started around 13:00 UTC (08:00 local).",
+   "impact": "Traffic on that network dropped by as much as 79% at 13:45 UTC. We could not find when it ended.",
+   "src": [
+    "radar_co"
+   ]
+  },
+  {
+   "id": "github",
+   "start": "2026-12-02",
+   "date": "2 Dec",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "GitHub: Webhooks and Actions disrupted for ~4.5 hours",
+   "what": "GitHub's status page marked a critical incident with Webhooks and Actions, 16:26–20:51 UTC. GitHub had several shorter incidents in the same weeks.",
+   "impact": "Automated builds and integrations for developers were delayed or failed.",
+   "src": [
+    "gh_dec2",
+    "gh_status"
+   ]
+  },
+  {
+   "id": "cfr2",
+   "start": "2026-12-01",
+   "date": "1–2 Dec",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "US",
+    "CA"
+   ],
+   "title": "Cloudflare R2: upload errors in eastern North America",
+   "what": "Cloudflare's status page marked a major incident: elevated errors for uploads to its R2 storage, 23:54–02:14 UTC.",
+   "impact": "Apps storing files in that region saw failed uploads for about 2 hours 20 minutes.",
+   "src": [
+    "cf_r2"
+   ]
+  },
+  {
+   "id": "chatgpt",
+   "start": "2026-11-30",
+   "date": "30 Nov",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "ChatGPT errors for about an hour",
+   "what": "OpenAI's status page marked a major incident, \"Elevated errors in ChatGPT\", 20:45–21:37 UTC.",
+   "impact": "Some chats failed or errored during that window.",
+   "src": [
+    "openai_status"
+   ]
+  },
+  {
+   "id": "haiti",
+   "start": "2026-11-24",
+   "date": "24–26 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "unc",
+   "tag": "Recovery not confirmed",
+   "countries": [
+    "HT"
+   ],
+   "title": "Haiti: Digicel fibre damaged, traffic falls to zero",
+   "what": "Cloudflare Radar reported a total loss of web traffic on Digicel Haiti after damage to its fibre along National Highway 1 (24 Nov), and again from about 16:00 UTC on 26 Nov.",
+   "impact": "Digicel customers lost internet. We could not confirm when service came back.",
+   "src": [
+    "radar_haiti1",
+    "radar_haiti2"
+   ]
+  },
+  {
+   "id": "ci",
+   "start": "2026-11-23",
+   "date": "23 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Power cut",
+   "countries": [
+    "CI"
+   ],
+   "title": "Côte d'Ivoire: grid failure cuts internet in Abidjan",
+   "what": "The power company CIE reported a high-voltage grid incident in parts of Abidjan and beyond.",
+   "impact": "Internet traffic dropped by as much as 70% from about 15:30 UTC.",
+   "src": [
+    "radar_ci"
+   ]
+  },
+  {
+   "id": "gf",
+   "start": "2026-11-22",
+   "date": "22–23 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Power cut",
+   "countries": [
+    "GF"
+   ],
+   "title": "French Guiana: power line fault, internet down ~5 hours",
+   "what": "A fault on 90 kV lines cut power across the coastal grid from about 23:30 UTC (20:30 local).",
+   "impact": "Traffic dropped by as much as 88%; the disruption lasted about five hours.",
+   "src": [
+    "radar_gf"
+   ]
+  },
+  {
+   "id": "dropbox",
+   "start": "2026-11-20",
+   "date": "20 Nov",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "Dropbox not working for some users for ~45 minutes",
+   "what": "Dropbox's status page marked a critical incident, 19:28–20:13 UTC.",
+   "impact": "Some users couldn't use Dropbox in that window.",
+   "src": [
+    "dropbox_nov20"
+   ]
+  },
+  {
+   "id": "cable",
+   "start": "2026-11-18",
+   "date": "18–28 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "PK"
+   ],
+   "title": "Pakistan: undersea cable breaks, internet slows for 10 days",
+   "what": "A fault in the SEA-ME-WE 5 cable about 11 km off the coast was reported on 18 Nov. Traffic was rerouted through other cables; the regulator said it was repaired on 28 Nov.",
+   "impact": "Cloudflare Radar saw web traffic from Pakistan drop by as much as 36% at one point.",
+   "src": [
+    "dawn",
+    "radar_pk"
+   ]
+  },
+  {
+   "id": "salt",
+   "start": "2026-11-18",
+   "date": "18 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "CH"
+   ],
+   "title": "Switzerland: Salt customers lose internet for hours",
+   "what": "From about 20:00 local time Salt customers reported no internet; Salt said it was fixed shortly before midnight. Swisscom and Sunrise were fine. No cause given.",
+   "impact": "Over 8,000 reports. Salt's home-internet traffic fell by up to 43% (19:15–23:00 UTC).",
+   "src": [
+    "nau",
+    "radar_ch"
+   ]
+  },
+  {
+   "id": "apple1",
+   "start": "2026-11-17",
+   "date": "17 Nov",
+   "kind": "service",
+   "stype": "news",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD"
+   ],
+   "title": "Apple: iCloud sign-in, App Store and Apple Pay break for hours",
+   "what": "From about 11:45 am New York time, people couldn't sign in to their Apple Accounts and Apple Store tills went offline. Apple blamed an \"internal update\" and said it wasn't a cyberattack.",
+   "impact": "iCloud Mail, App Store, Apple Music, Apple Pay and device activation were affected; Apple's own status page showed problems for almost 6 hours.",
+   "src": [
+    "macrumors",
+    "pagerly"
+   ]
+  },
+  {
+   "id": "banks",
+   "start": "2026-11-16",
+   "date": "16 Nov",
+   "kind": "service",
+   "stype": "news",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "US"
+   ],
+   "title": "US: Chase, Wells Fargo and Bank of America stumble; United flights held",
+   "what": "Chase customers couldn't see balances or move money; Chase blamed a software bug and said it was not a cyberattack. United Airlines reported a widespread system outage the same day and held departures.",
+   "impact": "Almost 5,000 Chase reports on Downdetector. United fixed its issue the same afternoon.",
+   "src": [
+    "bbc_banks",
+    "pagerly"
+   ]
+  },
+  {
+   "id": "faa",
+   "start": "2026-11-13",
+   "date": "13 Nov",
+   "kind": "service",
+   "stype": "official",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "US"
+   ],
+   "title": "US: every flight held on the ground for about 5 hours",
+   "what": "The FAA ordered a nationwide ground stop at about 3:30 pm New York time after old equipment became unstable when a flood of data hit its network. Flights resumed at 8:15 pm.",
+   "impact": "All US departures stopped; recovery took longer.",
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "id": "m365",
+   "start": "2026-11-12",
+   "date": "12–14 Nov",
+   "kind": "service",
+   "stype": "news",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "WORLD",
+    "US",
+    "GB",
+    "JP",
+    "PH",
+    "AU",
+    "ZA",
+    "NZ",
+    "BR",
+    "SG"
+   ],
+   "title": "Microsoft 365: Outlook, Teams and Copilot down for about a day",
+   "what": "Email, chat and AI tools failed in 70+ countries. Microsoft blamed a hidden bug in networking servers plus a capacity squeeze, not a cyberattack. Fully back by 14 Nov.",
+   "impact": "3.95 million Downdetector reports on the busiest day, 7 million+ over two days: the biggest outage of 2026. UK hospitals rescheduled procedures; Japan's government email failed; Immigration New Zealand paused visas; Brazil's top court paused legal deadlines.",
+   "src": [
+    "wiki_ms",
+    "ookla",
+    "radar_ms"
+   ]
+  },
+  {
+   "id": "ua",
+   "start": "2026-11-03",
+   "date": "3 & 9 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Power cut",
+   "countries": [
+    "UA"
+   ],
+   "title": "Ukraine: strikes on power plants cut internet in regions",
+   "what": "Damage to energy facilities cut power in Zhytomyr (3 Nov) and, after overnight Russian strikes, in Dnipropetrovsk Oblast (9 Nov).",
+   "impact": "Traffic fell by about 50% in Zhytomyr and about 20% in Dnipropetrovsk, where 600,000+ consumers reportedly lost power.",
+   "src": [
+    "radar_ua1",
+    "radar_ua2"
+   ]
+  },
+  {
+   "id": "do",
+   "start": "2026-11-07",
+   "date": "7 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Fixed",
+   "countries": [
+    "DO"
+   ],
+   "title": "Dominican Republic: Claro network fault",
+   "what": "A network fault at Claro Dominicana disrupted customers nationwide from about 16:45 UTC.",
+   "impact": "Traffic dropped by as much as 78% before recovering about two hours later.",
+   "src": [
+    "radar_do"
+   ]
+  },
+  {
+   "id": "aw",
+   "start": "2026-11-05",
+   "date": "5 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Power cut",
+   "countries": [
+    "AW"
+   ],
+   "title": "Aruba: island-wide blackout hits internet",
+   "what": "A power plant failure caused an island-wide blackout, disrupting the main telecom provider SETAR.",
+   "impact": "Traffic dropped by as much as 68%, recovering after about two hours.",
+   "src": [
+    "radar_aw"
+   ]
+  },
+  {
+   "id": "in_sd",
+   "start": "2026-11-02",
+   "date": "2–3 Nov",
+   "kind": "shutdown",
+   "stype": "rights",
+   "st": "rec",
+   "tag": "Ended",
+   "countries": [
+    "IN"
+   ],
+   "title": "India: mobile internet switched off in Arunachal Pradesh",
+   "what": "Authorities cut mobile internet in Upper Siang and parts of Siang for 36 hours from 5 am on 2 Nov, during a bandh (protest shutdown) against the Siang Upper Multipurpose (dam) Project.",
+   "impact": "India's only recorded shutdown in November, per SFLC.in data.",
+   "src": [
+    "medianama",
+    "privacy"
+   ]
+  },
+  {
+   "id": "pe",
+   "start": "2026-11-01",
+   "date": "1 Nov",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Power cut",
+   "countries": [
+    "PE"
+   ],
+   "title": "Peru: grid failure cuts power and internet in the north",
+   "what": "A grid failure from 20:00 UTC cut power in northern Peru.",
+   "impact": "Traffic from Tumbes fell to near zero and Piura dropped sharply, recovering by about 22:45 UTC.",
+   "src": [
+    "radar_pe"
+   ]
+  },
+  {
+   "id": "ioda",
+   "start": "2026-12-13",
+   "date": "30 Nov – 13 Dec",
+   "kind": "network",
+   "stype": "network",
+   "st": "rec",
+   "tag": "Cause unknown",
+   "countries": [
+    "VE",
+    "TN",
+    "EG",
+    "VI"
+   ],
+   "title": "Partial national outages picked up by network sensors",
+   "what": "IODA measurements (via WARNPOINT) flagged partial outages: Venezuela 13 Dec (up to 21% of networks, ~2 h), US Virgin Islands 9 Dec (up to 42%, ~1.5 h), Tunisia 8–11 Dec (up to 32%), Egypt 30 Nov–3 Dec (up to 24%).",
+   "impact": "These are measurements only. No cause has been reported, and some may be measurement glitches.",
+   "src": [
+    "warn"
+   ],
+   "cstart": {
+    "VE": "2026-12-13",
+    "VI": "2026-12-09",
+    "TN": "2026-12-08",
+    "EG": "2026-11-30"
+   }
+  },
+  {
+   "id": "iqjo",
+   "start": "2026-11-16",
+   "date": "Since 16 Nov",
+   "kind": "shutdown",
+   "stype": "rights",
+   "st": "ongoing",
+   "tag": "Still in force (20 Nov)",
+   "countries": [
+    "IQ",
+    "JO"
+   ],
+   "title": "Iraq and Jordan block Telegram nationwide",
+   "what": "Both governments blocked Telegram from 16 Nov, citing illegal or extremist content.",
+   "impact": "Telegram doesn't work without a VPN in either country.",
+   "src": [
+    "privacy"
+   ]
+  },
+  {
+   "id": "az",
+   "start": "2026-10-12",
+   "date": "Since 12 Oct",
+   "kind": "shutdown",
+   "stype": "rights",
+   "st": "ongoing",
+   "tag": "End not reported",
+   "countries": [
+    "AZ"
+   ],
+   "title": "Azerbaijan blocks TikTok, Instagram and X",
+   "what": "Blocked nationwide as protests against a school hijab ban grew.",
+   "impact": "No end reported as of 20 Nov.",
+   "src": [
+    "privacy"
+   ]
+  },
+  {
+   "id": "pk_sd",
+   "start": "2026-10-11",
+   "date": "Since 11 Oct",
+   "kind": "shutdown",
+   "stype": "rights",
+   "st": "ongoing",
+   "tag": "End not reported",
+   "countries": [
+    "PK"
+   ],
+   "title": "Pakistan: internet cut in Peshawar and four more districts",
+   "what": "All internet was cut in parts of Khyber Pakhtunkhwa during unrest; mobile data has also been off in much of Balochistan for months.",
+   "impact": "No end reported as of 20 Nov.",
+   "src": [
+    "privacy"
+   ]
+  },
+  {
+   "id": "ru",
+   "start": "2026-02-10",
+   "date": "Long-running",
+   "kind": "shutdown",
+   "stype": "rights",
+   "st": "ongoing",
+   "tag": "Still in force",
+   "countries": [
+    "RU"
+   ],
+   "title": "Russia: WhatsApp, Telegram and YouTube blocked; daily mobile cuts",
+   "what": "WhatsApp, Telegram and YouTube have been blocked nationwide since February, and mobile data is cut in rotating regions almost every day, often leaving only approved sites.",
+   "impact": "VPNs are increasingly blocked too.",
+   "src": [
+    "privacy"
+   ]
+  },
+  {
+   "id": "ir",
+   "start": "2026-05-26",
+   "date": "Since 26 May",
+   "kind": "shutdown",
+   "stype": "rights",
+   "st": "ongoing",
+   "tag": "Still in force",
+   "countries": [
+    "IR"
+   ],
+   "title": "Iran: slowed, tiered internet after 88-day blackout",
+   "what": "After being almost fully offline from 28 Feb to 26 May, Iran returned to a slowed, tiered internet.",
+   "impact": "Traffic settled at about 59% of pre-shutdown levels.",
+   "src": [
+    "privacy"
+   ]
+  },
+  {
+   "id": "mm",
+   "start": "2022-01-31",
+   "date": "Since 2022",
+   "kind": "shutdown",
+   "stype": "rights",
+   "st": "ongoing",
+   "tag": "Still in force",
+   "countries": [
+    "MM"
+   ],
+   "title": "Myanmar: about 125 townships still offline",
+   "what": "The military has kept about 125 townships without internet since 2022, and blocks news, social media and VPNs nationwide.",
+   "impact": "Millions have no or limited internet.",
+   "src": [
+    "privacy",
+    "accessnow"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "id": "whatsapp",
+   "n": "WhatsApp",
+   "a": "Wa",
+   "c": "#1faa59",
+   "group": "global",
+   "st": "rec",
+   "line": "Down about 3 hours on 14 Dec (from ~04:15 UTC). Back for most people.",
+   "stype": "news",
+   "src": "mashable",
+   "feed": "meta_wa_business",
+   "tip": "Use SMS or a normal phone call. Keep Signal or Telegram installed as a backup chat app."
+  },
+  {
+   "id": "instagram",
+   "n": "Instagram",
+   "a": "Ig",
+   "c": "#c13584",
+   "group": "global",
+   "st": "rec",
+   "line": "Hardest hit on 14 Dec: 32,900+ reports at the peak. Recovered.",
+   "stype": "news",
+   "src": "mashable",
+   "feed": null,
+   "tip": "Nothing to do but wait. Don't reinstall the app; that won't fix a server problem."
+  },
+  {
+   "id": "facebook",
+   "n": "Facebook",
+   "a": "Fb",
+   "c": "#2d6bf0",
+   "group": "global",
+   "st": "rec",
+   "line": "Feeds and Messenger failed on 14 Dec for about 3 hours. Recovered.",
+   "stype": "news",
+   "src": "mashable",
+   "feed": "meta_messenger",
+   "tip": "Message people by SMS or another app. Businesses: post an update on your other channels."
+  },
+  {
+   "id": "google",
+   "n": "Google Search",
+   "a": "G",
+   "c": "#4285f4",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Try another search engine (Bing, DuckDuckGo) or open the site you need directly."
+  },
+  {
+   "id": "gmail",
+   "n": "Gmail",
+   "a": "Gm",
+   "c": "#d93025",
+   "group": "global",
+   "st": "ok",
+   "line": "No Gmail incident on Google's status page in this period.",
+   "stype": "official",
+   "src": "gcp",
+   "feed": "google_gmail",
+   "tip": "Use the Gmail app's offline drafts, or reach people by phone or chat. Mail sent to you is usually delivered later, not lost."
+  },
+  {
+   "id": "youtube",
+   "n": "YouTube",
+   "a": "Yt",
+   "c": "#e12a2a",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period (its big one was in February).",
+   "stype": "news",
+   "src": "ookla",
+   "feed": null,
+   "tip": "Downloaded videos (YouTube Premium) still play offline. Otherwise wait it out."
+  },
+  {
+   "id": "gcloud",
+   "n": "Google Cloud",
+   "a": "GC",
+   "c": "#34a853",
+   "group": "global",
+   "st": "ok",
+   "line": "No new incidents on Google Cloud's status page since 20 Oct.",
+   "stype": "official",
+   "src": "gcp",
+   "feed": "google_cloud",
+   "tip": "If you run apps on it: check the status page and switch to another region if you can."
+  },
+  {
+   "id": "m365",
+   "n": "Microsoft 365",
+   "a": "M3",
+   "c": "#d9501d",
+   "group": "global",
+   "st": "rec",
+   "line": "Down about a day on 12–14 Nov in 70+ countries. Smaller sign-in blips since.",
+   "stype": "news",
+   "src": "wiki_ms",
+   "feed": "m365_consumer",
+   "tip": "Use the desktop apps with files saved on your computer. Share files by another route (USB, other cloud)."
+  },
+  {
+   "id": "outlook",
+   "n": "Outlook",
+   "a": "Ol",
+   "c": "#1478d4",
+   "group": "global",
+   "st": "rec",
+   "line": "Email down most of 12–13 Nov; a new sign-in spike on 12 Dec.",
+   "stype": "news",
+   "src": "ndtv",
+   "feed": "m365_consumer",
+   "tip": "Call or message urgent contacts. Write emails as drafts; send them when it's back."
+  },
+  {
+   "id": "teams",
+   "n": "Microsoft Teams",
+   "a": "Tm",
+   "c": "#5b5fc7",
+   "group": "global",
+   "st": "rec",
+   "line": "Chat and calls hit in the November outage. Fixed.",
+   "stype": "news",
+   "src": "wiki_ms",
+   "feed": null,
+   "tip": "Move the meeting to Zoom, Google Meet or a phone call, and send the link by SMS."
+  },
+  {
+   "id": "azure",
+   "n": "Microsoft Azure",
+   "a": "Az",
+   "c": "#0a7bd6",
+   "group": "global",
+   "st": "rec",
+   "line": "Cloud storage failed in dozens of regions on 13 Dec; restored that evening.",
+   "stype": "news",
+   "src": "gw",
+   "feed": "azure",
+   "tip": "Apps that run on Azure (some airlines, banks) may fail too. Check the company's own updates."
+  },
+  {
+   "id": "aws",
+   "n": "Amazon Web Services",
+   "a": "Aw",
+   "c": "#e59a12",
+   "group": "global",
+   "st": "ok",
+   "line": "No new posts on AWS's status feed in this period.",
+   "stype": "official",
+   "src": "aws",
+   "feed": "aws",
+   "tip": "Many apps run on AWS. If lots of unrelated apps fail at once, it may be a cloud outage: wait."
+  },
+  {
+   "id": "cloudflare",
+   "n": "Cloudflare",
+   "a": "Cf",
+   "c": "#e8781a",
+   "group": "global",
+   "st": "ok",
+   "line": "Upload errors in eastern North America for ~2 h on 1 Dec. Small issues since.",
+   "stype": "official",
+   "src": "cf_r2",
+   "feed": "sp_cloudflare",
+   "tip": "When Cloudflare breaks, many websites show errors at once. Nothing to fix on your side: wait."
+  },
+  {
+   "id": "x",
+   "n": "X",
+   "a": "X",
+   "c": "#222a3a",
+   "group": "global",
+   "st": "ok",
+   "line": "No outage found. Busy though: people rush here to check if something is down.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Use another platform to check news, or a site like Downdetector."
+  },
+  {
+   "id": "chatgpt",
+   "n": "ChatGPT / OpenAI",
+   "a": "Ai",
+   "c": "#10a37f",
+   "group": "global",
+   "st": "ok",
+   "line": "Errors for about an hour on 30 Nov. Minor error spikes since.",
+   "stype": "official",
+   "src": "openai_status",
+   "feed": "sp_openai",
+   "tip": "Try another AI assistant (Claude, Gemini, Copilot) and keep a copy of important chats."
+  },
+  {
+   "id": "claude",
+   "n": "Claude",
+   "a": "Cl",
+   "c": "#d97757",
+   "group": "global",
+   "st": "ok",
+   "line": "Errors across several models for ~50 min on 7 Dec.",
+   "stype": "official",
+   "src": "claude_dec7",
+   "feed": "sp_claude",
+   "tip": "Try another AI assistant for a while; check status.claude.com."
+  },
+  {
+   "id": "apple",
+   "n": "Apple / iCloud",
+   "a": "Ap",
+   "c": "#6b7488",
+   "group": "global",
+   "st": "rec",
+   "line": "iCloud sign-in and Apple Pay broke on 17 Nov; App Store and Music again on 8–9 Dec.",
+   "stype": "news",
+   "src": "macrumors",
+   "feed": "apple",
+   "tip": "Carry a physical card in case Apple Pay fails. Photos stay on your phone; they sync later."
+  },
+  {
+   "id": "netflix",
+   "n": "Netflix",
+   "a": "Nf",
+   "c": "#e50914",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period. No public status feed.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Downloaded episodes play offline. Otherwise wait, or watch something you saved."
+  },
+  {
+   "id": "spotify",
+   "n": "Spotify",
+   "a": "Sp",
+   "c": "#1db954",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period. No public status feed.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Downloaded playlists play offline (Premium). Switch on Offline mode in settings."
+  },
+  {
+   "id": "discord",
+   "n": "Discord",
+   "a": "Dc",
+   "c": "#5865f2",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage on its status page in this period.",
+   "stype": "official",
+   "src": null,
+   "feed": "sp_discord",
+   "tip": "Move the chat to another app for now and post the backup plan in advance."
+  },
+  {
+   "id": "zoom",
+   "n": "Zoom",
+   "a": "Zm",
+   "c": "#2d8cff",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage on its status page in this period.",
+   "stype": "official",
+   "src": null,
+   "feed": "sp_zoom",
+   "tip": "Switch to Google Meet, Teams or a phone call; Zoom also lets you dial in by phone."
+  },
+  {
+   "id": "slack",
+   "n": "Slack",
+   "a": "Sl",
+   "c": "#611f69",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage on its status page in this period.",
+   "stype": "official",
+   "src": null,
+   "feed": "slack",
+   "tip": "Agree a backup channel (email, WhatsApp group) for urgent work."
+  },
+  {
+   "id": "github",
+   "n": "GitHub",
+   "a": "Gh",
+   "c": "#24292f",
+   "group": "global",
+   "st": "ok",
+   "line": "Several short incidents; the longest hit Webhooks & Actions for ~4.5 h on 2 Dec.",
+   "stype": "official",
+   "src": "gh_dec2",
+   "feed": "sp_github",
+   "tip": "Keep working locally with git; push when it's back. Re-run failed builds later."
+  },
+  {
+   "id": "paypal",
+   "n": "PayPal",
+   "a": "Pp",
+   "c": "#003087",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period. No public status feed we could read.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Pay by card or bank transfer instead, and don't retry a payment many times."
+  },
+  {
+   "id": "stripe",
+   "n": "Stripe",
+   "a": "St",
+   "c": "#635bff",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period. Its public status feed looked out of date.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Shops: offer another payment option and tell customers it's temporary."
+  },
+  {
+   "id": "visa",
+   "n": "Visa",
+   "a": "Vi",
+   "c": "#1a1f71",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period. No public status feed.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Carry some cash and a card from a different network (Visa vs Mastercard vs local)."
+  },
+  {
+   "id": "mastercard",
+   "n": "Mastercard",
+   "a": "Mc",
+   "c": "#eb001b",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found in this period. No public status feed.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Carry some cash and a second card on a different network."
+  },
+  {
+   "id": "steam",
+   "n": "Steam",
+   "a": "Sm",
+   "c": "#1b2838",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found. Steam has no official status feed.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Switch Steam to Offline Mode before an outage so single-player games still start."
+  },
+  {
+   "id": "psn",
+   "n": "PlayStation Network",
+   "a": "Ps",
+   "c": "#0070d1",
+   "group": "global",
+   "st": "ok",
+   "line": "No outage on PlayStation's status page right now.",
+   "stype": "official",
+   "src": null,
+   "feed": "psn",
+   "tip": "Play offline or single-player games; online games will reconnect later."
+  },
+  {
+   "id": "xbox",
+   "n": "Xbox",
+   "a": "Xb",
+   "c": "#107c10",
+   "group": "global",
+   "st": "ok",
+   "line": "No outage on Xbox's status page right now.",
+   "stype": "official",
+   "src": null,
+   "feed": "xbox",
+   "tip": "Set your console as your Home Xbox so your games launch without signing in."
+  },
+  {
+   "id": "fortnite",
+   "n": "Fortnite / Epic Games",
+   "a": "Ep",
+   "c": "#2a2a2a",
+   "group": "global",
+   "st": "ok",
+   "line": "Short login failures on 18 Nov and 5 Dec.",
+   "stype": "official",
+   "src": "epic1",
+   "feed": "sp_epic",
+   "tip": "Nothing to fix your side. Wait a few minutes and try again."
+  },
+  {
+   "id": "tiktok",
+   "n": "TikTok",
+   "a": "Tk",
+   "c": "#111111",
+   "group": "global",
+   "st": "ok",
+   "line": "No outage found. Blocked by the government in Azerbaijan since 12 Oct.",
+   "stype": "none",
+   "src": "privacy",
+   "feed": null,
+   "tip": "Nothing to do but wait. Downloaded videos stay in your gallery."
+  },
+  {
+   "id": "telegram",
+   "n": "Telegram",
+   "a": "Tg",
+   "c": "#229ed9",
+   "group": "global",
+   "st": "ok",
+   "line": "No outage found. Blocked by governments in Russia, Iraq and Jordan.",
+   "stype": "none",
+   "src": "privacy",
+   "feed": null,
+   "tip": "Use SMS, WhatsApp or Signal. In countries that block it, a VPN may work."
+  },
+  {
+   "id": "signal",
+   "n": "Signal",
+   "a": "Si",
+   "c": "#3a76f0",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage found. No public status feed we could read.",
+   "stype": "none",
+   "src": null,
+   "feed": null,
+   "tip": "Use SMS or a phone call for urgent things."
+  },
+  {
+   "id": "reddit",
+   "n": "Reddit",
+   "a": "Rd",
+   "c": "#ff4500",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage on its status page in this period.",
+   "stype": "official",
+   "src": null,
+   "feed": "sp_reddit",
+   "tip": "Nothing to fix your side. Wait, or browse cached pages."
+  },
+  {
+   "id": "shopify",
+   "n": "Shopify",
+   "a": "Sh",
+   "c": "#5e8e3e",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage on its status page in this period.",
+   "stype": "official",
+   "src": null,
+   "feed": "sp_shopify",
+   "tip": "Shop owners: take orders by phone/DM and enter them later."
+  },
+  {
+   "id": "dropbox",
+   "n": "Dropbox",
+   "a": "Db",
+   "c": "#0061ff",
+   "group": "global",
+   "st": "ok",
+   "line": "Not working for some users for ~45 min on 20 Nov.",
+   "stype": "official",
+   "src": "dropbox_nov20",
+   "feed": "sp_dropbox",
+   "tip": "Files marked 'available offline' still open. Share by USB or another service."
+  },
+  {
+   "id": "coinbase",
+   "n": "Coinbase",
+   "a": "Cb",
+   "c": "#0052ff",
+   "group": "global",
+   "st": "ok",
+   "line": "Only small coin-specific pauses on its status page.",
+   "stype": "official",
+   "src": null,
+   "feed": "sp_coinbase",
+   "tip": "Don't panic-sell or retry transfers repeatedly. Wait for the status page to say it's fixed."
+  },
+  {
+   "id": "canva",
+   "n": "Canva",
+   "a": "Cv",
+   "c": "#00c4cc",
+   "group": "global",
+   "st": "ok",
+   "line": "Short incidents on 23 Nov and 8 Dec on its status page.",
+   "stype": "official",
+   "src": null,
+   "feed": "sp_canva",
+   "tip": "Download important designs as PDF/PNG ahead of deadlines."
+  },
+  {
+   "id": "linkedin",
+   "n": "LinkedIn",
+   "a": "Li",
+   "c": "#0a66c2",
+   "group": "global",
+   "st": "ok",
+   "line": "No major outage on its status page in this period.",
+   "stype": "official",
+   "src": null,
+   "feed": "sp_linkedin",
+   "tip": "Nothing to fix your side. Try again later."
+  },
+  {
+   "id": "kotak",
+   "n": "Kotak Mahindra Bank",
+   "a": "Ko",
+   "c": "#d3202b",
+   "group": "regional",
+   "countries": [
+    "IN"
+   ],
+   "st": "down",
+   "line": "App, net banking, UPI and ATMs failing since 21:50 IST on 13 Dec. No fix confirmed as of ~14:00 IST 14 Dec.",
+   "stype": "news",
+   "src": "theweek",
+   "feed": null,
+   "tip": "Use a different bank's UPI app or card, or cash. Don't retry failed payments: check your statement first."
+  },
+  {
+   "id": "upi",
+   "n": "UPI (India)",
+   "a": "Up",
+   "c": "#097939",
+   "group": "regional",
+   "countries": [
+    "IN"
+   ],
+   "st": "ok",
+   "line": "No nationwide UPI outage found. Kotak customers' UPI failed on 13–14 Dec.",
+   "stype": "news",
+   "src": "hbl",
+   "feed": null,
+   "tip": "If one bank's UPI fails, link another bank account in your UPI app. Keep some cash."
+  },
+  {
+   "id": "jio",
+   "n": "Jio",
+   "a": "Jio",
+   "c": "#2447c4",
+   "group": "regional",
+   "countries": [
+    "IN"
+   ],
+   "st": "rec",
+   "line": "Mobile internet complaints 09:55–13:32 IST on 14 Dec. Small numbers.",
+   "stype": "users",
+   "src": "geob_jio",
+   "feed": null,
+   "tip": "Switch to Wi-Fi or a second SIM. Calls and SMS often still work."
+  },
+  {
+   "id": "airtel",
+   "n": "Airtel",
+   "a": "Ai",
+   "c": "#e4262c",
+   "group": "regional",
+   "countries": [
+    "IN"
+   ],
+   "st": "rec",
+   "line": "Mobile internet complaints 10:17–11:56 IST on 14 Dec. Small numbers.",
+   "stype": "users",
+   "src": "geob_air",
+   "feed": null,
+   "tip": "Switch to Wi-Fi or a second SIM. Restart your phone once, then wait."
+  },
+  {
+   "id": "indigo",
+   "n": "IndiGo",
+   "a": "6E",
+   "c": "#3547b8",
+   "group": "regional",
+   "countries": [
+    "IN"
+   ],
+   "st": "rec",
+   "line": "Cancelled 260+ flights on 13–14 Dec after the Azure fault. Systems back up.",
+   "stype": "news",
+   "src": "gw",
+   "feed": null,
+   "tip": "Check flight status by SMS or the airline's website before leaving; ask for a refund or rebooking."
+  },
+  {
+   "id": "stanchart",
+   "n": "Standard Chartered",
+   "a": "Sc",
+   "c": "#0a8f5a",
+   "group": "regional",
+   "countries": [
+    "SG",
+    "HK",
+    "IN",
+    "PK",
+    "KE"
+   ],
+   "st": "rec",
+   "line": "Mobile and online banking shut ~45 hours (5–7 Dec). Mostly restored.",
+   "stype": "news",
+   "src": "stan",
+   "feed": null,
+   "tip": "Keep a second bank card or some cash. Use branches or ATMs if apps are down."
+  },
+  {
+   "id": "usbanks",
+   "n": "Chase & US banks",
+   "a": "Ch",
+   "c": "#1c5fa8",
+   "group": "regional",
+   "countries": [
+    "US"
+   ],
+   "st": "rec",
+   "line": "16 Nov: couldn't see balances or move money. Chase blamed a software bug.",
+   "stype": "news",
+   "src": "bbc_banks",
+   "feed": null,
+   "tip": "Your money is still there. Avoid repeat transfers; use another card or cash meanwhile."
+  },
+  {
+   "id": "united",
+   "n": "United Airlines",
+   "a": "Ua",
+   "c": "#1a3a8a",
+   "group": "regional",
+   "countries": [
+    "US"
+   ],
+   "st": "rec",
+   "line": "16 Nov: system outage held departures; fixed the same afternoon.",
+   "stype": "news",
+   "src": "pagerly",
+   "feed": null,
+   "tip": "Check the app and SMS alerts; ask the gate about rebooking."
+  },
+  {
+   "id": "faa",
+   "n": "US air traffic (FAA)",
+   "a": "Fa",
+   "c": "#4b5878",
+   "group": "regional",
+   "countries": [
+    "US"
+   ],
+   "st": "rec",
+   "line": "13 Nov: every US flight held on the ground for ~5 hours.",
+   "stype": "official",
+   "src": "faa",
+   "feed": null,
+   "tip": "Check nasstatus.faa.gov and your airline's app before leaving for the airport."
+  },
+  {
+   "id": "salt",
+   "n": "Salt (Switzerland)",
+   "a": "Sa",
+   "c": "#d6264b",
+   "group": "regional",
+   "countries": [
+    "CH"
+   ],
+   "st": "rec",
+   "line": "Home internet out for hours on 18 Nov. Over 8,000 reports.",
+   "stype": "network",
+   "src": "nau",
+   "feed": null,
+   "tip": "Use your phone's mobile data as a hotspot until home internet is back."
+  },
+  {
+   "id": "smw5",
+   "n": "Pakistan internet (SMW5 cable)",
+   "a": "Pk",
+   "c": "#12805c",
+   "group": "regional",
+   "countries": [
+    "PK"
+   ],
+   "st": "rec",
+   "line": "Undersea cable fault 18–28 Nov slowed the country. Repaired.",
+   "stype": "network",
+   "src": "dawn",
+   "feed": null,
+   "tip": "Expect slow speeds; download big files at night and keep video calls on audio."
+  },
+  {
+   "id": "digicel",
+   "n": "Digicel Haiti",
+   "a": "Dg",
+   "c": "#e3001b",
+   "group": "regional",
+   "countries": [
+    "HT"
+   ],
+   "st": "unc",
+   "line": "Traffic fell to zero after fibre damage on 24 and 26 Nov. Fix not confirmed.",
+   "stype": "network",
+   "src": "radar_haiti2",
+   "feed": null,
+   "tip": "Try another network's SIM or Wi-Fi; SMS may still work."
+  },
+  {
+   "id": "tigo",
+   "n": "Tigo (ex-Movistar) Colombia",
+   "a": "Tg",
+   "c": "#00377b",
+   "group": "regional",
+   "countries": [
+    "CO"
+   ],
+   "st": "unc",
+   "line": "Traffic down up to 79% on 3 Dec. End not confirmed.",
+   "stype": "network",
+   "src": "radar_co",
+   "feed": null,
+   "tip": "Switch to Wi-Fi or another operator's SIM."
+  },
+  {
+   "id": "claro_do",
+   "n": "Claro Dominicana",
+   "a": "Cr",
+   "c": "#da291c",
+   "group": "regional",
+   "countries": [
+    "DO"
+   ],
+   "st": "rec",
+   "line": "Network fault on 7 Nov; traffic down up to 78% for ~2 h.",
+   "stype": "network",
+   "src": "radar_do",
+   "feed": null,
+   "tip": "Switch to Wi-Fi or another operator; restart your router once."
+  },
+  {
+   "id": "setar",
+   "n": "SETAR (Aruba)",
+   "a": "Se",
+   "c": "#0067b1",
+   "group": "regional",
+   "countries": [
+    "AW"
+   ],
+   "st": "rec",
+   "line": "Island-wide blackout on 5 Nov cut internet for ~2 h.",
+   "stype": "network",
+   "src": "radar_aw",
+   "feed": null,
+   "tip": "Keep a charged power bank; mobile data may work longer than home internet in a blackout."
+  }
+ ],
+ "regions": [
+  "Americas",
+  "Europe",
+  "Africa",
+  "Middle East",
+  "Asia",
+  "Oceania"
+ ]
+}

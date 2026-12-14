@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>What broke? — outages around the world, works offline</title>
+<meta name="description" content="Which apps, banks, airlines and networks went down around the world, in plain English. Works offline.">
+<meta name="theme-color" content="#0a0d14">
+<meta property="og:title" content="What broke? — the outage tracker that works offline">
+<meta property="og:description" content="Big outages and internet shutdowns around the world, in plain English. Save it to your phone; it opens with no internet.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0d14'/%3E%3Cpath d='M14 40a26 26 0 0 1 36 0' stroke='%23ff4d5e' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='46' r='5' fill='%23ffb020'/%3E%3Cpath d='M12 12l40 40' stroke='%23eaf0ff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="pill-live"><i></i>Works offline</span>
+  <h1>What <span>broke?</span></h1>
+  <p class="lead">The outage tracker that still opens when the internet doesn&rsquo;t. Apps, banks, airlines and whole countries&rsquo; internet that failed around the world, in plain English.</p>
+  <div class="stamp">
+    <div class="box"><b>Stories checked</b><span class="big" id="snapTime"></span></div>
+    <div class="box livebox"><b>Live status</b><span class="big" id="liveTime"></span></div>
+    <div class="box"><b>Right now</b><span class="big" id="sumNow"></span></div>
+  </div>
+  <p class="note" id="modeNote"></p>
+</header>
+
+<div class="filterbox" role="group" aria-label="Choose a place">
+  <label for="place">Show</label>
+  <select id="place"></select>
+  <span class="fsum" id="fsum"></span>
+</div>
+
+<section id="grid-sec">
+  <h2>Big apps and services, worldwide <span class="n" id="cnt"></span></h2>
+  <p class="sub">Red = down, amber = disrupted, blue = was down, now fixed, grey = unclear, green = nothing major found. Tap <b>What to do</b> on any tile.</p>
+  <div class="bar" id="filters" role="group" aria-label="Filter services by status"></div>
+  <div class="grid" id="grid"></div>
+  <div class="srclegend" id="srclegend"></div>
+  <p class="legend">&ldquo;OK&rdquo; means we found no major outage for this period, not that the service is perfect. Tiles marked <b>official status page</b> refresh by themselves when this site is online; the rest are checked by hand.</p>
+</section>
+
+<section id="reg-sec">
+  <h2>Country and regional services <span class="n" id="rcnt"></span></h2>
+  <p class="sub">Banks, phone networks and airlines that broke in specific countries. Follows the place you picked above.</p>
+  <div class="grid" id="rgrid"></div>
+</section>
+
+<section id="tl-sec">
+  <h2>What happened, in order <span class="n" id="tlcnt"></span></h2>
+  <p class="sub">About the last six weeks. Newest first. Includes app outages, network and power cuts, and internet shutdowns ordered by governments. Every item links to its source (links need internet).</p>
+  <div class="kinds" id="kinds" role="group" aria-label="Filter events by type"></div>
+  <div class="tl" id="tl"></div>
+  <button class="chip more" id="tlmore" type="button">Show all</button>
+</section>
+
+<section id="map-sec">
+  <h2>Where it hit</h2>
+  <p class="sub">Tap a highlighted country or dot to see what happened there. Simplified map; worldwide outages aren&rsquo;t drawn.</p>
+  <div class="mapcard">
+    <div class="mapwrap"><svg class="map" id="map" role="img" aria-label="World map of recent outages"></svg></div>
+    <div class="maplegend"><span><i style="background:rgba(255,77,94,.85)"></i>Hit in the last two days</span><span><i style="background:rgba(255,176,32,.8)"></i>Still going or unclear</span><span><i style="background:rgba(56,189,248,.8)"></i>Earlier, now over</span><span>Dots mark small places</span></div>
+    <div class="rchips" id="rchips"></div>
+    <div class="panel" id="panel"></div>
+  </div>
+</section>
+
+<section id="more-sec">
+  <div class="two">
+    <div class="card">
+      <h3>When the internet is down: do this</h3>
+      <ul class="ck" id="ck"></ul>
+      <p class="small" style="margin-top:10px">Ticks are saved on this device only.</p>
+    </div>
+    <div class="card sky">
+      <h3>Skynet&rsquo;s 42-hour countdown</h3>
+      <div class="cd" id="cd"></div>
+      <div class="verdict" id="verdict"></div>
+      <p>A meme account, <b>@Skynetonsol</b>, posted &ldquo;In 42 hours, the Internet will shut down.&rdquo; It got about 11.9 million views as real outages piled up.</p>
+      <p><b>Our verdict:</b> no evidence of any shutdown. The problems we found have separate, ordinary causes (a software fault, a cut cable, a power failure, a government order). Microsoft said its Azure fault was not a cyberattack.</p>
+      <p class="fine">Deadline: 15 Dec 2026, 19:55 IST (14:25 UTC). Counting from your device&rsquo;s clock.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="save">
+    <h3>Save this page to your phone</h3>
+    <p id="saveText"></p>
+    <a class="btn" id="saveBtn" href="what-broke-offline.html" download="what-broke-offline.html">Download the offline file</a>
+    <button class="btn ghost" id="printBtn" type="button">Print / save as PDF</button>
+    <p class="small" id="saveMsg" style="margin-top:8px"></p>
+  </div>
+  <h3>Sources</h3>
+  <ul id="srcs"></ul>
+  <p class="small">Compiled by hand from public reports, plus official status pages read automatically. Report counts come from crowd-sourced trackers (Downdetector, GeoBlackout) and show how many people complained, not how many were affected. Network figures are from Cloudflare Radar and IODA measurements. Shutdown data is from PrivacyAffairs&rsquo; tracker (SFLC.in and Access Now #KeepItOn data). We left out anything we couldn&rsquo;t source. Not affiliated with any company named here.</p>
+</footer>
+</div>
+
+<script>
+var D = /*__CONTENT__*/null;
+var ST0 = /*__STATUS__*/null;
+var M = /*__MAP__*/null;
+var MODE = "/*__MODE__*/";
+<\/script>
+<script>
+(function(){
+"use strict";
+var S=D.sources, C=D.countries, H=3600e3, NOW=Date.now();
+var SNAP=new Date(D.snapshot_utc).getTime();
+var LABEL={down:"Down",dis:"Disrupted",rec:"Fixed",ok:"OK",unc:"Unclear",ong:"Ongoing"};
+var STYPE={official:"Official status page",news:"News reports",network:"Network data",users:"User reports",rights:"Rights trackers",none:"No live feed"};
+var KIND={service:"App & service outages",network:"Network & power cuts",shutdown:"Government shutdowns & blocks"};
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function link(k){var s=S[k];if(!s)return "";return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener noreferrer">'+esc(s[0])+' \u2197</a>'}
+function pad(n){return n<10?"0"+n:""+n}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function fmtLocal(t){try{return new Date(t).toLocaleString(undefined,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZoneName:"short"})}catch(e){return new Date(t).toUTCString()}}
+function fmtUTC(t){var d=new Date(t);return pad(d.getUTCHours())+":"+pad(d.getUTCMinutes())+" UTC"}
+function ago(t){var m=Math.round((Date.now()-t)/60000);if(m<1)return "just now";if(m<60)return m+" min ago";var h=Math.round(m/60);if(h<48)return h+" h ago";return Math.round(h/24)+" days ago"}
+
+/* ---------- live status: newest of embedded copy and last copy saved on this device ---------- */
+var LIVE=null;
+function pickLive(){
+  var best=ST0, c=null;
+  try{c=JSON.parse(store("wb2_status")||"null")}catch(e){}
+  if(c&&c.generated_at&&(!best||new Date(c.generated_at)>new Date(best.generated_at)))best=c;
+  LIVE=best;
+}
+function liveAge(){return LIVE&&LIVE.generated_at?Date.now()-new Date(LIVE.generated_at).getTime():Infinity}
+function liveFor(id){if(!LIVE||!LIVE.services)return null;var l=LIVE.services[id];return l||null}
+
+/* final status for a tile: editorial (hand-checked) + live feed when it is fresh */
+function resolve(t){
+  var ed=t.st, line=t.line, l=liveFor(t.id), fresh=liveAge()<3*H, stale=Date.now()-SNAP>72*H;
+  if(stale){ if(ed==="rec")ed="ok"; else if(ed==="down"||ed==="dis")ed="unc"; }
+  var st=ed, note=null;
+  if(l&&fresh&&!l.stale){
+    if(l.status==="down"||l.status==="dis"){st=l.status;note={c:"var(--"+l.status+")",t:"Official status page now: "+l.label}}
+    else if(l.status==="rec"){st=(ed==="down"||ed==="dis"||ed==="ok")?"rec":ed;note={c:"var(--rec)",t:"Official status page now: "+l.label}}
+    else{ if(ed==="down"||ed==="dis"||ed==="unc")st="rec"; note={c:"var(--ok)",t:"Official status page now: "+l.label}; }
+  }else if(l){note={c:"var(--faint)",t:"Official status page, last reading ("+ago(new Date(l.checked_at||LIVE.generated_at).getTime())+"): "+l.label}}
+  return {st:st,line:line,note:note,live:l};
+}
+
+/* ---------- place filter ---------- */
+var PLACE=store("wb2_place")||"ALL";
+function placeOk(ccs){
+  if(PLACE==="ALL")return true;
+  for(var i=0;i<ccs.length;i++){var cc=ccs[i];
+    if(cc==="WORLD")return true;
+    if(PLACE.indexOf("R:")===0){if(C[cc]&&C[cc][1].indexOf(PLACE.slice(2))>=0)return true}
+    else if(PLACE==="C:"+cc)return true;
+  }
+  return false;
+}
+function placeName(){if(PLACE==="ALL")return "the whole world";if(PLACE.indexOf("R:")===0)return PLACE.slice(2);var c=C[PLACE.slice(2)];return c?c[0]:PLACE}
+function buildPlace(){
+  var h='<option value="ALL">Whole world</option><optgroup label="Regions">';
+  D.regions.forEach(function(r){h+='<option value="R:'+esc(r)+'">'+esc(r)+'</option>'});
+  h+='</optgroup><optgroup label="Countries & territories">';
+  Object.keys(C).sort(function(a,b){return C[a][0].localeCompare(C[b][0])}).forEach(function(cc){h+='<option value="C:'+cc+'">'+esc(C[cc][0])+'</option>'});
+  $("place").innerHTML=h+'</optgroup>';
+  if(!$("place").querySelector('option[value="'+PLACE+'"]'))PLACE="ALL";
+  $("place").value=PLACE;
+  $("place").onchange=function(){PLACE=this.value;store("wb2_place",PLACE);SEL=null;renderPlaced()};
+}
+
+/* ---------- tiles ---------- */
+var FILTER="all";
+function tile(t){
+  var r=resolve(t), cc=t.countries?t.countries.join(" \u00b7 "):"";
+  var src=t.src&&S[t.src]?'<a href="'+esc(S[t.src][1])+'" target="_blank" rel="noopener noreferrer">'+esc(S[t.src][0].split(":")[0])+' \u2197</a>':"";
+  var stype=t.stype;
+  return '<article class="tile s-'+r.st+'" data-st="'+r.st+'">'+
+    '<div class="t-head"><div class="badge" style="background:'+esc(t.c)+'">'+esc(t.a)+'</div><div class="t-name">'+esc(t.n)+'</div><span class="st">'+LABEL[r.st]+'</span></div>'+
+    '<div class="t-meta"><span class="srcchip '+stype+'">'+STYPE[stype]+'</span>'+(r.live&&stype!=="official"?'<span class="srcchip official">+ official feed</span>':"")+(cc?'<span class="t-cc">'+esc(cc)+'</span>':"")+'</div>'+
+    '<div class="t-line">'+esc(r.line)+'</div>'+
+    (r.note?'<div class="live" style="--c2:'+r.note.c+'"><i></i><span>'+esc(r.note.t)+'</span></div>':"")+
+    (src?'<div class="t-src">'+src+'</div>':"")+
+    '<details class="tip"><summary>What to do</summary><p>'+esc(t.tip)+'</p></details>'+
+  '</article>';
+}
+function renderGrid(){
+  var G=D.services.filter(function(t){return t.group==="global"});
+  var order={down:0,dis:1,unc:2,rec:3,ok:4};
+  var rs=G.map(function(t){return {t:t,st:resolve(t).st}}).sort(function(a,b){return order[a.st]-order[b.st]});
+  var counts={all:rs.length,down:0,dis:0,rec:0,unc:0,ok:0};rs.forEach(function(x){counts[x.st]++});
+  var fs=[["all","All"],["down","Down"],["dis","Disrupted"],["rec","Fixed"],["unc","Unclear"],["ok","OK"]];
+  $("filters").innerHTML=fs.filter(function(f){return f[0]==="all"||counts[f[0]]}).map(function(f){
+    return '<button class="chip s-'+f[0]+'" type="button" data-f="'+f[0]+'" aria-pressed="'+(FILTER===f[0])+'">'+(f[0]!=="all"?'<span class="dot"></span>':"")+f[1]+' <span>'+counts[f[0]]+'</span></button>'}).join("");
+  $("filters").onclick=function(e){var b=e.target.closest("button");if(!b)return;FILTER=b.getAttribute("data-f");renderGrid()};
+  var shown=rs.filter(function(x){return FILTER==="all"||x.st===FILTER});
+  $("grid").innerHTML=shown.map(function(x){return tile(x.t)}).join("");
+  $("cnt").textContent=rs.length;
+  var all=D.services.map(function(t){return resolve(t).st});
+  var n={down:0,dis:0};all.forEach(function(s){if(n[s]!=null)n[s]++});
+  $("sumNow").textContent=n.down+" down \u00b7 "+n.dis+" disrupted";
+}
+function renderRegional(){
+  var R=D.services.filter(function(t){return t.group==="regional"&&placeOk(t.countries)});
+  var order={down:0,dis:1,unc:2,rec:3,ok:4};
+  R.sort(function(a,b){return order[resolve(a).st]-order[resolve(b).st]});
+  $("rgrid").innerHTML=R.length?R.map(tile).join(""):'<div class="empty">Nothing country-specific on record for '+esc(placeName())+' in this period. Worldwide outages above still apply.</div>';
+  $("rcnt").textContent=R.length;
+}
+
+/* ---------- timeline ---------- */
+var KINDF=store("wb2_kind")||"all", TLALL=false;
+function evColor(e){return e.st==="ongoing"?"ong":e.st==="unc"?"unc":e.st}
+function evList(){return D.events.filter(function(e){return placeOk(e.countries)&&(KINDF==="all"||e.kind===KINDF)}).sort(function(a,b){return a.start<b.start?1:-1})}
+function renderTimeline(){
+  var ks=[["all","Everything"]].concat(Object.keys(KIND).map(function(k){return [k,KIND[k]]}));
+  $("kinds").innerHTML=ks.map(function(k){return '<button class="chip" type="button" data-k="'+k[0]+'" aria-pressed="'+(KINDF===k[0])+'">'+esc(k[1])+'</button>'}).join("");
+  $("kinds").onclick=function(e){var b=e.target.closest("button");if(!b)return;KINDF=b.getAttribute("data-k");store("wb2_kind",KINDF);renderTimeline()};
+  var L=evList(), lim=TLALL?L.length:8;
+  $("tl").innerHTML=L.length?L.slice(0,lim).map(function(e){
+    var where=e.countries.map(function(c){return c==="WORLD"?"Worldwide":(C[c]?C[c][0]:c)}).join(", ");
+    return '<article class="ev s-'+evColor(e)+'"><div class="d">'+esc(e.date)+' <span class="tag">'+esc(e.tag)+'</span> <span class="srcchip '+e.stype+'">'+STYPE[e.stype]+'</span></div>'+
+      '<h3>'+esc(e.title)+'</h3><p><b>Where:</b> '+esc(where)+'</p><p><b>What happened:</b> '+esc(e.what)+'</p><p><b>Impact:</b> '+esc(e.impact)+'</p>'+
+      '<div class="srcs">'+e.src.map(link).join("")+'</div></article>'}).join(""):'<div class="empty">No events of this type for '+esc(placeName())+'.</div>';
+  $("tlcnt").textContent=L.length;
+  $("tlmore").className="chip more"+(L.length>8?"":" hide");
+  $("tlmore").textContent=TLALL?"Show fewer":"Show all "+L.length;
+}
+$("tlmore").onclick=function(){TLALL=!TLALL;renderTimeline()};
+
+/* ---------- map ---------- */
+var SEL=null;
+function proj(lon,lat){lat=Math.max(-58,Math.min(84,lat));return [(lon+180)/360*M.W,(84-lat)/142*M.H]}
+function countryState(cc){
+  var evs=D.events.filter(function(e){return e.countries.indexOf(cc)>=0&&placeOk([cc])});
+  if(!evs.length)return null;
+  var cls="earlier";
+  evs.forEach(function(e){var t=new Date(((e.cstart&&e.cstart[cc])||e.start)+"T00:00:00Z").getTime();
+    if(e.st==="ongoing"||e.st==="unc"||e.st==="down"){if(cls!=="today")cls="ongoing"}
+    if(SNAP-t<48*H)cls="today";});
+  return {cls:cls,evs:evs};
+}
+function renderMap(){
+  var svg=$("map");svg.setAttribute("viewBox","0 0 "+M.W+" "+M.H);
+  var h='<path class="land" d="'+M.land+'"/>', chips=[];
+  Object.keys(C).forEach(function(cc){
+    var s=countryState(cc), d=M.hi[cc];
+    if(d) h+='<path class="'+(s?"reg "+s.cls:"land")+(SEL===cc?" sel":"")+'" '+(s?'data-cc="'+cc+'" tabindex="0" role="button" aria-label="'+esc(C[cc][0])+'"':"")+' d="'+d+'"><title>'+esc(C[cc][0])+'</title></path>';
+    if(s)chips.push(cc);
+  });
+  Object.keys(C).forEach(function(cc){var p=C[cc][2],s=countryState(cc);if(!p||!s||M.hi[cc])return;var xy=proj(p[0],p[1]);
+    h+='<g class="mk '+s.cls+(SEL===cc?" sel":"")+'" data-cc="'+cc+'" tabindex="0" role="button" aria-label="'+esc(C[cc][0])+'"><circle class="ring" cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="6"/><circle class="core" cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="4.5"/><title>'+esc(C[cc][0])+'</title></g>'});
+  svg.innerHTML=h;
+  var o={today:0,ongoing:1,earlier:2};
+  chips.sort(function(a,b){return o[countryState(a).cls]-o[countryState(b).cls]||C[a][0].localeCompare(C[b][0])});
+  $("rchips").innerHTML=chips.map(function(cc){var s=countryState(cc);return '<button class="chip" type="button" data-cc="'+cc+'" aria-pressed="'+(SEL===cc)+'"><span class="dot" style="background:'+(s.cls==="today"?"var(--down)":s.cls==="ongoing"?"var(--ong)":"var(--rec)")+'"></span>'+esc(C[cc][0])+'</button>'}).join("");
+  if(!SEL||chips.indexOf(SEL)<0)SEL=chips[0]||null;
+  renderPanel();
+}
+function renderPanel(){
+  if(!SEL){$("panel").innerHTML='<p class="small">No country-specific events for '+esc(placeName())+'.</p>';return}
+  var s=countryState(SEL);
+  $("panel").innerHTML='<h3>'+esc(C[SEL][0])+'</h3><ul>'+s.evs.map(function(e){return '<li style="--c:var(--'+evColor(e)+')"><b>'+esc(e.date)+':</b> '+esc(e.title)+' <span class="small">('+esc(e.tag)+')</span></li>'}).join("")+'</ul>';
+  [].forEach.call(document.querySelectorAll("#map [data-cc]"),function(n){n.classList.toggle("sel",n.getAttribute("data-cc")===SEL)});
+  [].forEach.call(document.querySelectorAll("#rchips button"),function(n){n.setAttribute("aria-pressed",n.getAttribute("data-cc")===SEL)});
+}
+function pick(e){var n=e.target.closest("[data-cc]");if(!n)return;SEL=n.getAttribute("data-cc");renderPanel()}
+$("map").addEventListener("click",pick);$("rchips").addEventListener("click",pick);
+$("map").addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(e)}});
+
+/* ---------- checklist ---------- */
+var CK=[
+ "<b>Is it just you?</b> Switch between Wi-Fi and mobile data, then try another app. If everything is slow, it\u2019s probably your connection. If only one app fails, the problem is on their side.",
+ "<b>Don\u2019t keep retrying payments.</b> You can end up paying twice. Check your bank statement before you try again.",
+ "<b>Use another way to reach people.</b> Normal calls and SMS use different systems from WhatsApp. Keep a second chat app installed.",
+ "<b>Keep some cash</b> and a card from a different bank or network. Card terminals and instant payments can fail when one bank has trouble.",
+ "<b>Save the important stuff offline:</b> screenshot tickets, boarding passes and QR codes, and download maps for your area.",
+ "<b>Write down 2\u20133 key phone numbers</b> on paper: family, your doctor, your bank.",
+ "<b>Charge your phone</b> and keep a power bank handy. Power cuts often take the internet down with them.",
+ "<b>Be careful with \u201cservice restored\u201d messages.</b> Scammers love outages. Only log in through the official app or website.",
+ "<b>If your government has blocked an app</b>, local news and SMS may be the only updates. Using VPNs can be illegal in some places; know your local rules."
+];
+function renderChecklist(){
+  var saved={};try{saved=JSON.parse(store("wb2_ck")||"{}")||{}}catch(e){}
+  $("ck").innerHTML=CK.map(function(t,i){return '<li><label><input type="checkbox" data-i="'+i+'"'+(saved[i]?" checked":"")+'><span>'+t+'</span></label></li>'}).join("");
+  $("ck").onchange=function(e){var i=e.target.getAttribute("data-i");saved[i]=e.target.checked;store("wb2_ck",JSON.stringify(saved))};
+}
+
+/* ---------- countdown ---------- */
+var DL=new Date(D.skynet_deadline_utc).getTime();
+function tick(){
+  var ms=DL-Date.now(), done=ms<=0; ms=Math.max(0,ms);
+  var d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
+  $("cd").className="cd"+(done?" done":"");
+  $("cd").innerHTML=[[d,"days"],[h,"hours"],[m,"min"],[s,"sec"]].map(function(x){return '<div><b>'+pad(x[0])+'</b><span>'+x[1]+'</span></div>'}).join("");
+  $("verdict").textContent=done?"Deadline passed. If you can read this, the internet is still here (or you saved this page).":"Prediction status: unconfirmed.";
+}
+
+/* ---------- header, sources, save ---------- */
+function renderHeader(){
+  $("snapTime").textContent=fmtLocal(SNAP);
+  $("snapTime").title=new Date(SNAP).toUTCString();
+  var lb=$("liveTime"), a=liveAge();
+  if(LIVE&&LIVE.generated_at){var t=new Date(LIVE.generated_at).getTime();
+    lb.innerHTML='<i style="--c2:'+(a<3*H?"var(--ok)":"var(--dis)")+'"></i>Updated '+esc(ago(t));
+    lb.parentNode.title=fmtLocal(t)+" \u00b7 "+fmtUTC(t);
+  }else lb.innerHTML='<i></i>Not available';
+  var online=navigator.onLine!==false, hosted=MODE==="hosted";
+  $("modeNote").innerHTML=hosted&&online
+    ? "<b>Online:</b> tiles marked <b>Official status page</b> refresh by themselves every few minutes from the companies\u2019 public status pages. Everything else (news, country events, shutdowns) was checked by hand at the time shown above."
+    : "<b>Offline mode:</b> you\u2019re seeing the <b>last saved data</b>, not live status. Official status readings are from \u201cLive status\u201d above; stories were checked at the time shown. Things may have changed since.";
+  $("saveText").innerHTML=hosted
+    ? "Do it now, while you\u2019re online: download the single offline file, keep it in your phone\u2019s Files / Downloads and open it with your browser. Try it once in airplane mode. You can also send it to friends over WhatsApp, AirDrop or Bluetooth. This site also keeps working offline in the browser you opened it in."
+    : "You already have the offline file. Keep it in Files / Downloads and share it over WhatsApp, AirDrop, Bluetooth or a USB stick. Get a fresh copy whenever you\u2019re back online.";
+}
+function renderSources(){
+  var used={};D.events.forEach(function(e){e.src.forEach(function(k){used[k]=1})});D.services.forEach(function(t){if(t.src)used[t.src]=1});
+  $("srcs").innerHTML=Object.keys(S).filter(function(k){return used[k]}).map(function(k){return '<li>'+link(k)+'</li>'}).join("")+
+    '<li>Live official status pages: '+(LIVE&&LIVE.services?Object.keys(LIVE.services).map(function(k){var l=LIVE.services[k];return '<a href="'+esc(l.page||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(l.source_name||k)+'</a>'}).join(", "):"none saved")+'</li>';
+  $("srclegend").innerHTML=["official","news","network","users","none"].map(function(k){return '<span class="srcchip '+k+'">'+STYPE[k]+'</span>'}).join("");
+}
+$("printBtn").onclick=function(){window.print()};
+if(MODE!=="hosted"){
+  $("saveBtn").textContent="Save another copy";
+  $("saveBtn").onclick=function(e){e.preventDefault();try{
+    var blob=new Blob(["<!doctype html>\n"+document.documentElement.outerHTML],{type:"text/html"});
+    var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="what-broke-offline.html";document.body.appendChild(a);a.click();a.remove();
+    $("saveMsg").textContent="Saved. Look in your Downloads.";}catch(err){$("saveMsg").textContent="Your browser blocked the download. Use your browser\u2019s Share or Save page option instead."}};
+}
+
+function renderPlaced(){
+  $("fsum").textContent="Showing events, regional services and map for "+placeName()+". Worldwide outages always show.";
+  renderRegional();TLALL=false;renderTimeline();renderMap();
+}
+function renderAll(){renderHeader();renderGrid();renderPlaced();renderSources()}
+
+/* ---------- refresh from data/status.json when online ---------- */
+function refresh(){
+  var url=MODE==="hosted"?"data/status.json":(D.site_url?D.site_url.replace(/\/?$/,"/")+"data/status.json":null);
+  if(!url||!window.fetch||navigator.onLine===false||(MODE!=="hosted"&&location.protocol==="file:"&&!D.site_url))return;
+  fetch(url+(url.indexOf("?")<0?"?t=":"&t=")+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    if(!j||!j.generated_at||!j.services)return;
+    if(!LIVE||new Date(j.generated_at)>=new Date(LIVE.generated_at)){LIVE=j;store("wb2_status",JSON.stringify(j));renderHeader();renderGrid();renderRegional();renderSources()}
+  }).catch(function(){});
+}
+
+pickLive();buildPlace();renderChecklist();renderAll();tick();
+setInterval(tick,1000);
+setInterval(function(){renderHeader()},60000);
+refresh();setInterval(refresh,5*60000);
+window.addEventListener("online",function(){refresh();renderHeader()});
+window.addEventListener("offline",renderHeader);
+if(MODE==="hosted"&&"serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){
+  window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});
+}
+})();
+<\/script>
+</body>
+</html>
