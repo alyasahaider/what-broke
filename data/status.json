@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21T17:16:24.546Z",
+ "generated_at": "2026-12-21T23:45:43.312Z",
  "services": {
   "apple": {
    "page": "https://www.apple.com/support/systemstatus/",
    "source_name": "Apple System Status",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.610Z",
+   "checked_at": "2026-12-21T23:45:42.941Z",
    "feed": "apple"
   },
   "aws": {
@@ -14,7 +14,7 @@
    "source_name": "AWS Health Dashboard",
    "status": "ok",
    "label": "No new posts on AWS's status feed in the last 12 hours",
-   "checked_at": "2026-12-21T17:16:23.668Z",
+   "checked_at": "2026-12-21T23:45:42.840Z",
    "feed": "aws_rss"
   },
   "azure": {
@@ -22,7 +22,7 @@
    "source_name": "Azure status page",
    "status": "ok",
    "label": "No active Azure incidents",
-   "checked_at": "2026-12-21T17:16:23.503Z",
+   "checked_at": "2026-12-21T23:45:42.885Z",
    "feed": "azure_rss"
   },
   "canva": {
@@ -32,7 +32,7 @@
    "label": "Fixed: Some users may have issues using Canva",
    "since": "2026-12-21T13:04:23.621+11:00",
    "url": "https://stspg.io/snzx7l3p7h0w",
-   "checked_at": "2026-12-21T17:16:24.341Z",
+   "checked_at": "2026-12-21T23:45:43.179Z",
    "feed": "statuspage"
   },
   "chatgpt": {
@@ -40,7 +40,7 @@
    "source_name": "OpenAI status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.256Z",
+   "checked_at": "2026-12-21T23:45:43.312Z",
    "feed": "statuspage"
   },
   "claude": {
@@ -48,22 +48,17 @@
    "source_name": "Claude status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:23.796Z",
+   "checked_at": "2026-12-21T23:45:42.944Z",
    "feed": "statuspage"
   },
   "cloudflare": {
    "page": "https://www.cloudflarestatus.com",
    "source_name": "Cloudflare Status status page",
    "status": "ok",
-   "label": "Minor issue: Increased HTTP Errors in Amsterdam",
-   "since": "2026-12-21T14:27:17.125Z",
-   "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+   "label": "Minor issue: Incorrect geo location for some Cloudflare WARP users",
+   "since": "2026-12-18T07:25:49.797Z",
+   "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
    "incidents": [
-    {
-     "name": "Increased HTTP Errors in Amsterdam",
-     "impact": "minor",
-     "status": "monitoring"
-    },
     {
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",
@@ -75,7 +70,7 @@
      "status": "identified"
     }
    ],
-   "checked_at": "2026-12-21T17:16:23.789Z",
+   "checked_at": "2026-12-21T23:45:43.010Z",
    "feed": "statuspage"
   },
   "coinbase": {
@@ -83,7 +78,7 @@
    "source_name": "Coinbase status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.117Z",
+   "checked_at": "2026-12-21T23:45:43.067Z",
    "feed": "statuspage"
   },
   "discord": {
@@ -91,7 +86,7 @@
    "source_name": "Discord status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:23.816Z",
+   "checked_at": "2026-12-21T23:45:42.962Z",
    "feed": "statuspage"
   },
   "dropbox": {
@@ -99,7 +94,7 @@
    "source_name": "Dropbox status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.297Z",
+   "checked_at": "2026-12-21T23:45:43.074Z",
    "feed": "statuspage"
   },
   "facebook": {
@@ -107,7 +102,7 @@
    "source_name": "Meta status (business tools)",
    "status": "ok",
    "label": "Meta's business status page: no known issues",
-   "checked_at": "2026-12-21T17:16:23.460Z",
+   "checked_at": "2026-12-21T23:45:42.823Z",
    "feed": "meta_orgs"
   },
   "fortnite": {
@@ -115,7 +110,7 @@
    "source_name": "Epic Games Public status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.035Z",
+   "checked_at": "2026-12-21T23:45:43.066Z",
    "feed": "statuspage"
   },
   "gcloud": {
@@ -123,7 +118,7 @@
    "source_name": "Google Cloud status",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.523Z",
+   "checked_at": "2026-12-21T23:45:42.870Z",
    "feed": "google_cloud"
   },
   "github": {
@@ -131,7 +126,7 @@
    "source_name": "GitHub status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:23.947Z",
+   "checked_at": "2026-12-21T23:45:42.967Z",
    "feed": "statuspage"
   },
   "gmail": {
@@ -139,7 +134,7 @@
    "source_name": "Google Workspace status",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.516Z",
+   "checked_at": "2026-12-21T23:45:42.834Z",
    "feed": "google_ws"
   },
   "linkedin": {
@@ -147,7 +142,7 @@
    "source_name": "LinkedIn status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.331Z",
+   "checked_at": "2026-12-21T23:45:43.228Z",
    "feed": "statuspage"
   },
   "m365": {
@@ -155,7 +150,7 @@
    "source_name": "Microsoft 365 status page",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.571Z",
+   "checked_at": "2026-12-21T23:45:42.965Z",
    "feed": "m365"
   },
   "outlook": {
@@ -163,7 +158,7 @@
    "source_name": "Microsoft 365 status page",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.599Z",
+   "checked_at": "2026-12-21T23:45:42.990Z",
    "feed": "m365"
   },
   "psn": {
@@ -171,7 +166,7 @@
    "source_name": "PlayStation Network status",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.730Z",
+   "checked_at": "2026-12-21T23:45:42.984Z",
    "feed": "psn"
   },
   "reddit": {
@@ -179,7 +174,7 @@
    "source_name": "Reddit status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.085Z",
+   "checked_at": "2026-12-21T23:45:43.088Z",
    "feed": "statuspage"
   },
   "shopify": {
@@ -187,7 +182,7 @@
    "source_name": "Shopify status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.083Z",
+   "checked_at": "2026-12-21T23:45:43.017Z",
    "feed": "statuspage"
   },
   "slack": {
@@ -195,7 +190,7 @@
    "source_name": "Slack status page",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.578Z",
+   "checked_at": "2026-12-21T23:45:42.868Z",
    "feed": "slack"
   },
   "whatsapp": {
@@ -203,7 +198,7 @@
    "source_name": "Meta status (business tools)",
    "status": "ok",
    "label": "Meta's business status page: no known issues",
-   "checked_at": "2026-12-21T17:16:23.461Z",
+   "checked_at": "2026-12-21T23:45:42.820Z",
    "feed": "meta_orgs"
   },
   "xbox": {
@@ -211,7 +206,7 @@
    "source_name": "Xbox status page",
    "status": "ok",
    "label": "No problems reported",
-   "checked_at": "2026-12-21T17:16:23.732Z",
+   "checked_at": "2026-12-21T23:45:42.977Z",
    "feed": "xbox"
   },
   "zoom": {
@@ -219,7 +214,7 @@
    "source_name": "Zoom status page",
    "status": "ok",
    "label": "All systems operational",
-   "checked_at": "2026-12-21T17:16:24.545Z",
+   "checked_at": "2026-12-21T23:45:43.298Z",
    "feed": "statuspage"
   }
  },
